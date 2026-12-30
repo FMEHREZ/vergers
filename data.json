@@ -1,0 +1,7013 @@
+{
+"verger": {
+"id": "verger",
+"title": "Fiche des deux vergers",
+"intro": "Le socle commun : toutes les autres pages, y compris les ventes et l’irrigation à venir, s’y rattachent.",
+"cols": [
+[
+"v",
+"Verger"
+],
+[
+"k",
+"Information"
+],
+[
+"val",
+"Valeur"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"v": "Verger 1",
+"k": "Nom dans votre Excel",
+"val": "MBZ1",
+"src": "Excel",
+"id": "verger-001"
+},
+{
+"v": "Verger 1",
+"k": "Stade",
+"val": "Adulte, en pleine production",
+"src": "Votre message",
+"id": "verger-002"
+},
+{
+"v": "Verger 1",
+"k": "Surface",
+"val": "1,4 ha (cellule « Surface » de l’onglet 2026)",
+"src": "Votre Excel 2026",
+"id": "verger-003"
+},
+{
+"v": "Verger 1",
+"k": "Objectif de production",
+"val": "30 T en 2026/27, 40 T espérées en 2027/28",
+"src": "Votre réponse du 30/12",
+"id": "verger-004"
+},
+{
+"v": "Verger 1",
+"k": "Équivalent arbres adultes",
+"val": "365",
+"src": "Votre Excel 2027",
+"id": "verger-005"
+},
+{
+"v": "Verger 1",
+"k": "Production 2024/25",
+"val": "15 T",
+"src": "Votre Excel 2026",
+"id": "verger-006"
+},
+{
+"v": "Verger 1",
+"k": "Irrigation",
+"val": "Goutte à goutte",
+"src": "Votre Excel 2027",
+"id": "verger-007"
+},
+{
+"v": "Verger 1",
+"k": "Localisation",
+"val": "Menzel Bouzelfa, Tunisie",
+"src": "Votre message du 30/12",
+"id": "verger-008"
+},
+{
+"v": "Verger 2",
+"k": "Nom dans votre Excel",
+"val": "MBZ2",
+"src": "Excel",
+"id": "verger-009"
+},
+{
+"v": "Verger 2",
+"k": "Stade",
+"val": "Rajeuni à l’automne 2026 : 330 clémentiniers et 130 oliviers plantés, 100 bons agrumes adultes gardés",
+"src": "Votre réponse du 30/12",
+"id": "verger-010"
+},
+{
+"v": "Verger 2",
+"k": "Surface",
+"val": "",
+"src": "",
+"id": "verger-011"
+},
+{
+"v": "Verger 2",
+"k": "Objectif de production",
+"val": "Aucun la première année : enracinement et formation",
+"src": "Proposition Claude",
+"id": "verger-012"
+},
+{
+"v": "Verger 2",
+"k": "Irrigation",
+"val": "Goutte à goutte",
+"src": "Votre Excel 2027",
+"id": "verger-013"
+},
+{
+"v": "Verger 2",
+"k": "Localisation",
+"val": "Menzel Bouzelfa, Tunisie. Le sondage y est situé",
+"src": "Votre message du 30/12",
+"id": "verger-014"
+},
+{
+"v": "Verger 1",
+"k": "Débit d’irrigation",
+"val": "3,2 L/s, soit 11,5 m³/h",
+"src": "Votre message du 30/12",
+"id": "verger-015"
+},
+{
+"v": "Verger 1",
+"k": "Injection d’engrais",
+"val": "Aspiration par dépression, baril de 100 L vidé en 20 à 30 minutes (4 à 6 m³ d’eau)",
+"src": "Votre message du 30/12",
+"id": "verger-016"
+},
+{
+"v": "Verger 1",
+"k": "Eau apportée",
+"val": "20 à 66 m³ par jour selon la météo",
+"src": "Votre message du 30/12",
+"id": "verger-017"
+},
+{
+"v": "Verger 2",
+"k": "Sol",
+"val": "Sableux, l’eau s’y infiltre vite",
+"src": "Votre note d’irrigation",
+"id": "verger-018"
+},
+{
+"v": "Verger 2",
+"k": "Goutteurs des jeunes plants",
+"val": "2 par plant, 4 L/h, à 30 cm du tronc",
+"src": "Votre note d’irrigation",
+"id": "verger-019"
+}
+],
+"v": 1
+},
+"groupes": {
+"id": "groupes",
+"title": "Groupes d’arbres",
+"intro": "Les doses par arbre s’appliquent à ces groupes. Changer un nombre ici ne modifie pas encore les calendriers : la page Sol a sa propre colonne.",
+"cols": [
+[
+"v",
+"Verger"
+],
+[
+"g",
+"Groupe"
+],
+[
+"n",
+"Nombre"
+],
+[
+"d",
+"Composition"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"v": "Verger 1",
+"g": "Adultes ma7alli",
+"n": "213",
+"d": "Thomson, clémentine, sekasli, séfi, tangerine",
+"src": "Votre Excel 2027",
+"id": "groupes-001"
+},
+{
+"v": "Verger 1",
+"g": "Adultes autres",
+"n": "136",
+"d": "Meski, maltaises, mandarine, citronnier, lime…",
+"src": "Votre Excel 2027",
+"id": "groupes-002"
+},
+{
+"v": "Verger 1",
+"g": "Jeunes A",
+"n": "106",
+"d": "35 thomson + 71 clémentine",
+"src": "Votre Excel 2027",
+"id": "groupes-003"
+},
+{
+"v": "Verger 1",
+"g": "Jeunes B",
+"n": "40",
+"d": "30 thomson + 9 clémentine = 39 dans la note, 40 dans l’Excel",
+"src": "Votre Excel 2027",
+"id": "groupes-004"
+},
+{
+"v": "Verger 1",
+"g": "Jeunes sekasli",
+"n": "38",
+"d": "18 de 2 ans et 20 de 1 an. Même dose que les clémentiniers",
+"src": "Votre réponse du 30/12",
+"id": "groupes-005"
+},
+{
+"v": "Verger 1",
+"g": "Jeunes cédratier / volka",
+"n": "22",
+"d": "19 + 3. Même dose que les clémentiniers",
+"src": "Votre réponse du 30/12",
+"id": "groupes-006"
+},
+{
+"v": "Verger 2",
+"g": "Clémentiniers nouveaux",
+"n": "330",
+"d": "Colonne « MBZ2 clémentine »",
+"src": "Votre Excel 2027",
+"id": "groupes-007"
+},
+{
+"v": "Verger 2",
+"g": "Agrumes gros",
+"n": "50",
+"d": "Bons arbres conservés après l’arrachage. Conduits comme le verger 1",
+"src": "Votre réponse du 30/12",
+"id": "groupes-008"
+},
+{
+"v": "Verger 2",
+"g": "Agrumes moyens",
+"n": "50",
+"d": "Conservés aussi, demi-dose. Conduits comme le verger 1",
+"src": "Votre réponse du 30/12",
+"id": "groupes-009"
+},
+{
+"v": "Verger 2",
+"g": "Jeunes oliviers",
+"n": "130",
+"d": "Futurs brise-vent, même âge que les clémentiniers",
+"src": "Votre réponse du 30/12",
+"id": "groupes-010"
+}
+],
+"v": 1
+},
+"arbres": {
+"id": "arbres",
+"title": "Inventaire par variété, verger 1",
+"intro": "Recopié de votre note, avec les lignes hors agrumes.",
+"cols": [
+[
+"c",
+"Catégorie"
+],
+[
+"g",
+"Variété"
+],
+[
+"ad",
+"Adultes"
+],
+[
+"je",
+"Jeunes"
+],
+[
+"rq",
+"Précision"
+]
+],
+"rows": [
+{
+"c": "Ma7alli",
+"g": "Thomson",
+"ad": "94",
+"je": "65",
+"rq": "Jeunes : 35 A + 30 B",
+"id": "arbres-001"
+},
+{
+"c": "Ma7alli",
+"g": "Mélange meski et thomson",
+"ad": "11",
+"je": "",
+"rq": "",
+"id": "arbres-002"
+},
+{
+"c": "Ma7alli",
+"g": "Clémentine",
+"ad": "68",
+"je": "80",
+"rq": "Jeunes : 71 A + 9 B",
+"id": "arbres-003"
+},
+{
+"c": "Ma7alli",
+"g": "Sekasli",
+"ad": "31",
+"je": "38",
+"rq": "Confirmé : 18 de 2 ans et 20 de 1 an",
+"id": "arbres-004"
+},
+{
+"c": "Ma7alli",
+"g": "Séfi",
+"ad": "6",
+"je": "",
+"rq": "",
+"id": "arbres-005"
+},
+{
+"c": "Ma7alli",
+"g": "Tangerine",
+"ad": "3",
+"je": "",
+"rq": "",
+"id": "arbres-006"
+},
+{
+"c": "Autres agrumes",
+"g": "Meski",
+"ad": "31",
+"je": "",
+"rq": "",
+"id": "arbres-007"
+},
+{
+"c": "Autres agrumes",
+"g": "Malti",
+"ad": "61",
+"je": "",
+"rq": "",
+"id": "arbres-008"
+},
+{
+"c": "Autres agrumes",
+"g": "Meski malti",
+"ad": "15",
+"je": "",
+"rq": "",
+"id": "arbres-009"
+},
+{
+"c": "Autres agrumes",
+"g": "Meski rose",
+"ad": "2",
+"je": "",
+"rq": "",
+"id": "arbres-010"
+},
+{
+"c": "Autres agrumes",
+"g": "Mandarine",
+"ad": "7",
+"je": "",
+"rq": "",
+"id": "arbres-011"
+},
+{
+"c": "Autres agrumes",
+"g": "Double fine",
+"ad": "3",
+"je": "",
+"rq": "",
+"id": "arbres-012"
+},
+{
+"c": "Autres agrumes",
+"g": "Pamplemousse",
+"ad": "2",
+"je": "",
+"rq": "",
+"id": "arbres-013"
+},
+{
+"c": "Autres agrumes",
+"g": "Cédratier / volka",
+"ad": "",
+"je": "22",
+"rq": "19 + 3 ; les 3 adultes sont entre parenthèses dans la note",
+"id": "arbres-014"
+},
+{
+"c": "Autres agrumes",
+"g": "Citronnier",
+"ad": "8",
+"je": "",
+"rq": "",
+"id": "arbres-015"
+},
+{
+"c": "Autres agrumes",
+"g": "Lime",
+"ad": "5",
+"je": "",
+"rq": "",
+"id": "arbres-016"
+},
+{
+"c": "Autres agrumes",
+"g": "Beldi / citron vert",
+"ad": "2",
+"je": "",
+"rq": "",
+"id": "arbres-017"
+},
+{
+"c": "Hors agrumes",
+"g": "Olivier",
+"ad": "28",
+"je": "",
+"rq": "",
+"id": "arbres-018"
+},
+{
+"c": "Hors agrumes",
+"g": "Grenadier",
+"ad": "49",
+"je": "50",
+"rq": "14 + 35 adultes",
+"id": "arbres-019"
+},
+{
+"c": "Hors agrumes",
+"g": "Cognassier",
+"ad": "5",
+"je": "148",
+"rq": "",
+"id": "arbres-020"
+},
+{
+"c": "Hors agrumes",
+"g": "Figuier",
+"ad": "",
+"je": "7",
+"rq": "",
+"id": "arbres-021"
+},
+{
+"c": "Hors agrumes",
+"g": "Goyavier",
+"ad": "1",
+"je": "",
+"rq": "",
+"id": "arbres-022"
+}
+]
+},
+"sol": {
+"id": "sol",
+"title": "Calendrier des apports au sol",
+"intro": "Doses en grammes d’engrais du commerce, pas en unités pures. Le total se recalcule quand vous changez la dose ou le nombre d’arbres. Verger 2 : programme B affiché par défaut pour les jeunes clémentiniers ; A reste disponible. Les deux restent sous 140 g d’azote par arbre.",
+"cols": [
+[
+"v",
+"Verger"
+],
+[
+"p",
+"Période"
+],
+[
+"g",
+"Arbres"
+],
+[
+"e",
+"Élément"
+],
+[
+"en",
+"Engrais"
+],
+[
+"d",
+"Dose, g/arbre"
+],
+[
+"n",
+"Arbres, nb"
+],
+[
+"t",
+"Total, kg"
+],
+[
+"mo",
+"Moyen d’apport"
+],
+[
+"rq",
+"Précision"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Adultes ma7alli",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "500",
+"n": "213",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre janvier et février",
+"src": "Votre Excel 2027",
+"id": "sol-001"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Adultes autres",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "250",
+"n": "136",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre janvier et février",
+"src": "Votre Excel 2027",
+"id": "sol-002"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Jeunes A",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "250",
+"n": "106",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre janvier et février",
+"src": "Votre Excel 2027",
+"id": "sol-003"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Jeunes B",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "200",
+"n": "40",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre janvier et février",
+"src": "Votre Excel 2027",
+"id": "sol-004"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Adultes ma7alli",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "150",
+"n": "213",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre janvier et février",
+"src": "Votre Excel 2027",
+"id": "sol-005"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Adultes autres",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "75",
+"n": "136",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre janvier et février",
+"src": "Votre Excel 2027",
+"id": "sol-006"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Jeunes A",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "100",
+"n": "106",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre janvier et février",
+"src": "Votre Excel 2027",
+"id": "sol-007"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Jeunes B",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "50",
+"n": "40",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre janvier et février",
+"src": "Votre Excel 2027",
+"id": "sol-008"
+},
+{
+"v": "Verger 1",
+"p": "février",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "15",
+"mo": "Fertigation",
+"rq": "3 barils de 5 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-009",
+"lot": "5.0"
+},
+{
+"v": "Verger 1",
+"p": "fin février à début mars",
+"g": "A : grands (5 m)",
+"e": "Fe",
+"en": "Chélate de fer",
+"d": "48",
+"n": "168",
+"t": "",
+"mo": "Fertigation",
+"rq": "60 % de la dose annuelle. Pas le même jour que l’acide phosphorique",
+"src": "Votre réponse du 30/12",
+"id": "sol-010"
+},
+{
+"v": "Verger 1",
+"p": "fin février à début mars",
+"g": "B : moyens (3 m)",
+"e": "Fe",
+"en": "Chélate de fer",
+"d": "18",
+"n": "84",
+"t": "",
+"mo": "Fertigation",
+"rq": "60 % de la dose annuelle. Pas le même jour que l’acide phosphorique",
+"src": "Votre réponse du 30/12",
+"id": "sol-011"
+},
+{
+"v": "Verger 1",
+"p": "fin février à début mars",
+"g": "C : jeunes (2 m)",
+"e": "Fe",
+"en": "Chélate de fer",
+"d": "9",
+"n": "95",
+"t": "",
+"mo": "Fertigation",
+"rq": "60 % de la dose annuelle. Pas le même jour que l’acide phosphorique",
+"src": "Votre réponse du 30/12",
+"id": "sol-012"
+},
+{
+"v": "Verger 1",
+"p": "fin février à début mars",
+"g": "D : petits (1 m)",
+"e": "Fe",
+"en": "Chélate de fer",
+"d": "3",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "60 % de la dose annuelle. Pas le même jour que l’acide phosphorique",
+"src": "Votre réponse du 30/12",
+"id": "sol-013"
+},
+{
+"v": "Verger 1",
+"p": "février",
+"g": "Tout le verger",
+"e": "N",
+"en": "Acide nitrique",
+"d": "",
+"n": "",
+"t": "",
+"mo": "Fertigation",
+"rq": "Quantité absente de vos notes",
+"src": "Vos notes PDF",
+"id": "sol-014"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Adultes ma7alli",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "700",
+"n": "213",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre mars et avril",
+"src": "Votre Excel 2027",
+"id": "sol-015"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Adultes autres",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "350",
+"n": "136",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre mars et avril",
+"src": "Votre Excel 2027",
+"id": "sol-016"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Jeunes A",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "500",
+"n": "106",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre mars et avril",
+"src": "Votre Excel 2027",
+"id": "sol-017"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Jeunes B",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "250",
+"n": "40",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre mars et avril",
+"src": "Votre Excel 2027",
+"id": "sol-018"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Adultes ma7alli",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "400",
+"n": "213",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre mars et avril",
+"src": "Votre Excel 2027",
+"id": "sol-019"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Adultes autres",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "200",
+"n": "136",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre mars et avril",
+"src": "Votre Excel 2027",
+"id": "sol-020"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Jeunes A",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "200",
+"n": "106",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre mars et avril",
+"src": "Votre Excel 2027",
+"id": "sol-021"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Jeunes B",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "100",
+"n": "40",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Couvre mars et avril",
+"src": "Votre Excel 2027",
+"id": "sol-022"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "15",
+"mo": "Fertigation",
+"rq": "3 barils de 5 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-023",
+"lot": "5.0"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Tout le verger",
+"e": "AA + algues",
+"en": "Engrais liquide",
+"d": "",
+"n": "",
+"t": "",
+"mo": "À préciser",
+"rq": "10 L dans l’Excel ; 5 L dans la note",
+"src": "Votre Excel 2027",
+"id": "sol-024"
+},
+{
+"v": "Verger 1",
+"p": "avril",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "15",
+"mo": "Fertigation",
+"rq": "3 barils de 5 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-025",
+"lot": "5.0"
+},
+{
+"v": "Verger 1",
+"p": "avril",
+"g": "Tout le verger",
+"e": "AA + algues",
+"en": "Engrais liquide",
+"d": "",
+"n": "",
+"t": "",
+"mo": "À préciser",
+"rq": "10 L dans l’Excel",
+"src": "Votre Excel 2027",
+"id": "sol-026"
+},
+{
+"v": "Verger 1",
+"p": "mai",
+"g": "Tout le verger",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "",
+"n": "",
+"t": "97,5",
+"mo": "Fertigation",
+"rq": "Continuer en granulés s’il pleut",
+"src": "Votre Excel 2027",
+"id": "sol-027"
+},
+{
+"v": "Verger 1",
+"p": "mai",
+"g": "Tout le verger",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "",
+"n": "",
+"t": "90",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-028"
+},
+{
+"v": "Verger 1",
+"p": "mai",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "15",
+"mo": "Fertigation",
+"rq": "3 barils de 5 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-029",
+"lot": "5.0"
+},
+{
+"v": "Verger 1",
+"p": "mai",
+"g": "Tout le verger",
+"e": "AA + algues",
+"en": "Engrais liquide",
+"d": "",
+"n": "",
+"t": "",
+"mo": "À préciser",
+"rq": "10 L dans l’Excel",
+"src": "Votre Excel 2027",
+"id": "sol-030"
+},
+{
+"v": "Verger 1",
+"p": "juin",
+"g": "Tout le verger",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "",
+"n": "",
+"t": "65",
+"mo": "Fertigation",
+"rq": "Continuer en granulés s’il pleut",
+"src": "Votre Excel 2027",
+"id": "sol-031"
+},
+{
+"v": "Verger 1",
+"p": "juin",
+"g": "Tout le verger",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "",
+"n": "",
+"t": "60",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-032"
+},
+{
+"v": "Verger 1",
+"p": "juin",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "10,4",
+"mo": "Fertigation",
+"rq": "2 barils de 5,2 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-033",
+"lot": "5.2"
+},
+{
+"v": "Verger 1",
+"p": "juin",
+"g": "Tout le verger",
+"e": "AA + algues",
+"en": "Engrais liquide",
+"d": "",
+"n": "",
+"t": "",
+"mo": "À préciser",
+"rq": "10 L dans l’Excel",
+"src": "Votre Excel 2027",
+"id": "sol-034"
+},
+{
+"v": "Verger 1",
+"p": "juillet",
+"g": "Tout le verger",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "",
+"n": "",
+"t": "32,5",
+"mo": "Fertigation",
+"rq": "Continuer en granulés s’il pleut",
+"src": "Votre Excel 2027",
+"id": "sol-038"
+},
+{
+"v": "Verger 1",
+"p": "juillet",
+"g": "Tout le verger",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "",
+"n": "",
+"t": "120",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-039"
+},
+{
+"v": "Verger 1",
+"p": "juillet",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "4,5",
+"mo": "Fertigation",
+"rq": "1 baril de 4,5 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-040",
+"lot": "4.5"
+},
+{
+"v": "Verger 1",
+"p": "juillet",
+"g": "Tout le verger",
+"e": "AA + algues",
+"en": "Engrais liquide",
+"d": "",
+"n": "",
+"t": "",
+"mo": "À préciser",
+"rq": "10 L dans l’Excel",
+"src": "Votre Excel 2027",
+"id": "sol-041"
+},
+{
+"v": "Verger 1",
+"p": "août",
+"g": "Tout le verger",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "",
+"n": "",
+"t": "32,5",
+"mo": "Fertigation",
+"rq": "Continuer en granulés s’il pleut",
+"src": "Votre Excel 2027",
+"id": "sol-045"
+},
+{
+"v": "Verger 1",
+"p": "août",
+"g": "Tout le verger",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "",
+"n": "",
+"t": "90",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-046"
+},
+{
+"v": "Verger 1",
+"p": "août",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "4,5",
+"mo": "Fertigation",
+"rq": "1 baril de 4,5 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-047",
+"lot": "4.5"
+},
+{
+"v": "Verger 1",
+"p": "septembre",
+"g": "Tout le verger",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "",
+"n": "",
+"t": "30",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-050"
+},
+{
+"v": "Verger 1",
+"p": "septembre",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "7,5",
+"mo": "Fertigation",
+"rq": "1 baril de 7,5 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-051",
+"lot": "7.5"
+},
+{
+"v": "Verger 1",
+"p": "octobre",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "10,4",
+"mo": "Fertigation",
+"rq": "2 barils de 5,2 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-052",
+"lot": "5.2"
+},
+{
+"v": "Verger 1",
+"p": "novembre",
+"g": "Tout le verger",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "",
+"n": "",
+"t": "10,4",
+"mo": "Fertigation",
+"rq": "2 barils de 5,2 kg dans le mois, sans fractionner davantage. Ensuite, 30 minutes d’eau claire",
+"src": "Votre Excel 2027",
+"id": "sol-053",
+"lot": "5.2"
+},
+{
+"v": "Verger 2",
+"p": "février",
+"g": "Clémentiniers nouveaux",
+"e": "P",
+"en": "DAP 18-46",
+"d": "73",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "73 g par mois, en couronne à 30–40 cm du tronc, légèrement enfoui puis arrosé. Jamais dans le goutte à goutte",
+"src": "Votre message du 30/12",
+"id": "sol-054",
+"pg": "B"
+},
+{
+"v": "Verger 2",
+"p": "janvier à février",
+"g": "Agrumes gros",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "500",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-055"
+},
+{
+"v": "Verger 2",
+"p": "janvier à février",
+"g": "Agrumes gros",
+"e": "P",
+"en": "DAP 18-46",
+"d": "150",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-056"
+},
+{
+"v": "Verger 2",
+"p": "janvier à février",
+"g": "Agrumes gros",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "150",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-057"
+},
+{
+"v": "Verger 2",
+"p": "janvier à février",
+"g": "Agrumes moyens",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "250",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-058"
+},
+{
+"v": "Verger 2",
+"p": "janvier à février",
+"g": "Agrumes moyens",
+"e": "P",
+"en": "DAP 18-46",
+"d": "75",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-059"
+},
+{
+"v": "Verger 2",
+"p": "janvier à février",
+"g": "Agrumes moyens",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "75",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-060"
+},
+{
+"v": "Verger 2",
+"p": "février",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "61",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Programme A. En deux passages dans le mois",
+"src": "Votre Excel 2027",
+"id": "sol-061",
+"pg": "A"
+},
+{
+"v": "Verger 2",
+"p": "février",
+"g": "Clémentiniers nouveaux",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "35",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Mode à confirmer",
+"src": "Votre Excel 2027",
+"id": "sol-062"
+},
+{
+"v": "Verger 2",
+"p": "fin février",
+"g": "Jeunes oliviers",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "79",
+"n": "130",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Réduit de l’azote apporté par le DAP",
+"src": "Votre Excel 2027",
+"id": "sol-063"
+},
+{
+"v": "Verger 2",
+"p": "fin février",
+"g": "Jeunes oliviers",
+"e": "P",
+"en": "DAP 18-46",
+"d": "20",
+"n": "130",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "À la place de l’acide : si petite dose, il ne suffirait pas à acidifier cette eau",
+"src": "Analyse du puits, mai 2024 + calcul",
+"id": "sol-064"
+},
+{
+"v": "Verger 2",
+"p": "fin février",
+"g": "Jeunes oliviers",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "40",
+"n": "130",
+"t": "",
+"mo": "À préciser",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-065"
+},
+{
+"v": "Verger 2",
+"p": "mars",
+"g": "Clémentiniers nouveaux",
+"e": "P",
+"en": "DAP 18-46",
+"d": "73",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "73 g par mois, en couronne à 30–40 cm du tronc, légèrement enfoui puis arrosé. Jamais dans le goutte à goutte",
+"src": "Votre message du 30/12",
+"id": "sol-066",
+"pg": "B"
+},
+{
+"v": "Verger 2",
+"p": "mars",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "84",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Programme A. En deux passages dans le mois",
+"src": "Votre Excel 2027",
+"id": "sol-067",
+"pg": "A"
+},
+{
+"v": "Verger 2",
+"p": "mars",
+"g": "Clémentiniers nouveaux",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "53",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Mode à confirmer",
+"src": "Votre Excel 2027",
+"id": "sol-068"
+},
+{
+"v": "Verger 2",
+"p": "mars à avril",
+"g": "Agrumes gros",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "500",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-069"
+},
+{
+"v": "Verger 2",
+"p": "mars à avril",
+"g": "Agrumes gros",
+"e": "P",
+"en": "DAP 18-46",
+"d": "200",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-070"
+},
+{
+"v": "Verger 2",
+"p": "mars à avril",
+"g": "Agrumes gros",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "400",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-071"
+},
+{
+"v": "Verger 2",
+"p": "mars à avril",
+"g": "Agrumes moyens",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "250",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-072"
+},
+{
+"v": "Verger 2",
+"p": "mars à avril",
+"g": "Agrumes moyens",
+"e": "P",
+"en": "DAP 18-46",
+"d": "100",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-073"
+},
+{
+"v": "Verger 2",
+"p": "mars à avril",
+"g": "Agrumes moyens",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "200",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-074"
+},
+{
+"v": "Verger 2",
+"p": "avril",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "84",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Programme A. En deux passages dans le mois",
+"src": "Votre Excel 2027",
+"id": "sol-075",
+"pg": "A"
+},
+{
+"v": "Verger 2",
+"p": "avril",
+"g": "Clémentiniers nouveaux",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "53",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Mode à confirmer",
+"src": "Votre Excel 2027",
+"id": "sol-076"
+},
+{
+"v": "Verger 2",
+"p": "mi-avril",
+"g": "Jeunes oliviers",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "53",
+"n": "130",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Réduit de l’azote apporté par le DAP",
+"src": "Votre Excel 2027",
+"id": "sol-077"
+},
+{
+"v": "Verger 2",
+"p": "mi-avril",
+"g": "Jeunes oliviers",
+"e": "P",
+"en": "DAP 18-46",
+"d": "13",
+"n": "130",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "À la place de l’acide : si petite dose, il ne suffirait pas à acidifier cette eau",
+"src": "Analyse du puits, mai 2024 + calcul",
+"id": "sol-078"
+},
+{
+"v": "Verger 2",
+"p": "mi-avril",
+"g": "Jeunes oliviers",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "20",
+"n": "130",
+"t": "",
+"mo": "À préciser",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-079"
+},
+{
+"v": "Verger 2",
+"p": "mai",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "42",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme A. En deux passages dans le mois",
+"src": "Votre Excel 2027",
+"id": "sol-080",
+"pg": "A"
+},
+{
+"v": "Verger 2",
+"p": "mai",
+"g": "Clémentiniers nouveaux",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "35",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-081"
+},
+{
+"v": "Verger 2",
+"p": "mai",
+"g": "Agrumes gros",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "271",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-082"
+},
+{
+"v": "Verger 2",
+"p": "mai",
+"g": "Agrumes gros",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "250",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-083"
+},
+{
+"v": "Verger 2",
+"p": "mai",
+"g": "Agrumes moyens",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "135",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-084"
+},
+{
+"v": "Verger 2",
+"p": "mai",
+"g": "Agrumes moyens",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "125",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-085"
+},
+{
+"v": "Verger 2",
+"p": "juin",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "42",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme A. En deux passages dans le mois",
+"src": "Votre Excel 2027",
+"id": "sol-086",
+"pg": "A"
+},
+{
+"v": "Verger 2",
+"p": "juin",
+"g": "Clémentiniers nouveaux",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "53",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-087"
+},
+{
+"v": "Verger 2",
+"p": "juin",
+"g": "Agrumes gros",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "180",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-088"
+},
+{
+"v": "Verger 2",
+"p": "juin",
+"g": "Agrumes gros",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "167",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-089"
+},
+{
+"v": "Verger 2",
+"p": "juin",
+"g": "Agrumes moyens",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "90",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-090"
+},
+{
+"v": "Verger 2",
+"p": "juin",
+"g": "Agrumes moyens",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "83",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-091"
+},
+{
+"v": "Verger 2",
+"p": "juillet",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "21",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme A. En deux passages dans le mois",
+"src": "Votre Excel 2027",
+"id": "sol-092",
+"pg": "A"
+},
+{
+"v": "Verger 2",
+"p": "juillet",
+"g": "Clémentiniers nouveaux",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "53",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-093"
+},
+{
+"v": "Verger 2",
+"p": "juillet",
+"g": "Agrumes gros",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "90",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-094"
+},
+{
+"v": "Verger 2",
+"p": "juillet",
+"g": "Agrumes gros",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "333",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-095"
+},
+{
+"v": "Verger 2",
+"p": "juillet",
+"g": "Agrumes moyens",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "45",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-096"
+},
+{
+"v": "Verger 2",
+"p": "juillet",
+"g": "Agrumes moyens",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "167",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-097"
+},
+{
+"v": "Verger 2",
+"p": "août",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "42",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme A. En deux passages dans le mois",
+"src": "Votre Excel 2027",
+"id": "sol-098",
+"pg": "A"
+},
+{
+"v": "Verger 2",
+"p": "août",
+"g": "Clémentiniers nouveaux",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "35",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-099"
+},
+{
+"v": "Verger 2",
+"p": "août",
+"g": "Agrumes gros",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "90",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-100"
+},
+{
+"v": "Verger 2",
+"p": "août",
+"g": "Agrumes gros",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "250",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-101"
+},
+{
+"v": "Verger 2",
+"p": "août",
+"g": "Agrumes moyens",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "45",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-102"
+},
+{
+"v": "Verger 2",
+"p": "août",
+"g": "Agrumes moyens",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "125",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-103"
+},
+{
+"v": "Verger 2",
+"p": "septembre",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "42",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme A. En deux passages dans le mois",
+"src": "Votre Excel 2027",
+"id": "sol-104",
+"pg": "A"
+},
+{
+"v": "Verger 2",
+"p": "septembre",
+"g": "Clémentiniers nouveaux",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "35",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-105"
+},
+{
+"v": "Verger 2",
+"p": "septembre",
+"g": "Agrumes gros",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "83",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-106"
+},
+{
+"v": "Verger 2",
+"p": "septembre",
+"g": "Agrumes moyens",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "42",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "Granulés si le goutte à goutte n’est pas posé",
+"src": "Votre Excel 2027",
+"id": "sol-107"
+},
+{
+"v": "Verger 2",
+"p": "octobre",
+"g": "Agrumes gros",
+"e": "P",
+"en": "DAP 18-46",
+"d": "50",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-108"
+},
+{
+"v": "Verger 2",
+"p": "octobre",
+"g": "Agrumes moyens",
+"e": "P",
+"en": "DAP 18-46",
+"d": "25",
+"n": "50",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "sol-109"
+},
+{
+"v": "Verger 2",
+"p": "mars",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "45",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Programme B",
+"src": "Votre réponse du 30/12",
+"pg": "B",
+"id": "sol-110"
+},
+{
+"v": "Verger 2",
+"p": "avril",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "45",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Programme B",
+"src": "Votre réponse du 30/12",
+"pg": "B",
+"id": "sol-111"
+},
+{
+"v": "Verger 2",
+"p": "juin",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "42",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme B",
+"src": "Votre réponse du 30/12",
+"pg": "B",
+"id": "sol-113"
+},
+{
+"v": "Verger 2",
+"p": "juillet",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "21",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme B",
+"src": "Votre réponse du 30/12",
+"pg": "B",
+"id": "sol-114"
+},
+{
+"v": "Verger 2",
+"p": "août",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "42",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme B",
+"src": "Votre réponse du 30/12",
+"pg": "B",
+"id": "sol-115"
+},
+{
+"v": "Verger 2",
+"p": "septembre",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "42",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme B",
+"src": "Votre réponse du 30/12",
+"pg": "B",
+"id": "sol-116"
+},
+{
+"v": "Verger 2",
+"p": "février",
+"g": "Clémentiniers nouveaux",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "73",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme A. 1 kg d’acide pour 1,5 m³ d’eau au plus, puis 30 minutes d’eau claire. Vérifier un pH de 5 au dernier goutteur",
+"src": "Votre réponse du 30/12",
+"pg": "A",
+"id": "sol-117"
+},
+{
+"v": "Verger 2",
+"p": "mars",
+"g": "Clémentiniers nouveaux",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "73",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme A. 1 kg d’acide pour 1,5 m³ d’eau au plus, puis 30 minutes d’eau claire. Vérifier un pH de 5 au dernier goutteur",
+"src": "Votre réponse du 30/12",
+"pg": "A",
+"id": "sol-118"
+},
+{
+"v": "Verger 2",
+"p": "avril",
+"g": "Clémentiniers nouveaux",
+"e": "P",
+"en": "Acide phosphorique",
+"d": "73",
+"n": "330",
+"t": "",
+"mo": "Fertigation",
+"rq": "Programme A. 1 kg d’acide pour 1,5 m³ d’eau au plus, puis 30 minutes d’eau claire. Vérifier un pH de 5 au dernier goutteur",
+"src": "Votre réponse du 30/12",
+"pg": "A",
+"id": "sol-119"
+},
+{
+"v": "Verger 1",
+"p": "début mai",
+"g": "A : grands (5 m)",
+"e": "Fe",
+"en": "Chélate de fer",
+"d": "32",
+"n": "168",
+"t": "",
+"mo": "Fertigation",
+"rq": "40 % de la dose annuelle",
+"src": "Votre réponse du 30/12",
+"id": "sol-120"
+},
+{
+"v": "Verger 1",
+"p": "début mai",
+"g": "B : moyens (3 m)",
+"e": "Fe",
+"en": "Chélate de fer",
+"d": "12",
+"n": "84",
+"t": "",
+"mo": "Fertigation",
+"rq": "40 % de la dose annuelle",
+"src": "Votre réponse du 30/12",
+"id": "sol-121"
+},
+{
+"v": "Verger 1",
+"p": "début mai",
+"g": "C : jeunes (2 m)",
+"e": "Fe",
+"en": "Chélate de fer",
+"d": "6",
+"n": "95",
+"t": "",
+"mo": "Fertigation",
+"rq": "40 % de la dose annuelle",
+"src": "Votre réponse du 30/12",
+"id": "sol-122"
+},
+{
+"v": "Verger 1",
+"p": "début mai",
+"g": "D : petits (1 m)",
+"e": "Fe",
+"en": "Chélate de fer",
+"d": "2",
+"n": "50",
+"t": "",
+"mo": "Fertigation",
+"rq": "40 % de la dose annuelle",
+"src": "Votre réponse du 30/12",
+"id": "sol-123"
+},
+{
+"v": "Verger 1",
+"p": "février",
+"g": "Jeunes sekasli et cédratiers",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "61",
+"n": "60",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Dose des clémentiniers. Dès mai, ils sont nourris par le goutte à goutte commun",
+"src": "Votre réponse du 30/12",
+"id": "sol-124"
+},
+{
+"v": "Verger 1",
+"p": "février",
+"g": "Jeunes sekasli et cédratiers",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "35",
+"n": "60",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Dose des clémentiniers. Dès mai, ils sont nourris par le goutte à goutte commun",
+"src": "Votre réponse du 30/12",
+"id": "sol-125"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Jeunes sekasli et cédratiers",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "84",
+"n": "60",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Dose des clémentiniers. Dès mai, ils sont nourris par le goutte à goutte commun",
+"src": "Votre réponse du 30/12",
+"id": "sol-126"
+},
+{
+"v": "Verger 1",
+"p": "mars",
+"g": "Jeunes sekasli et cédratiers",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "53",
+"n": "60",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Dose des clémentiniers. Dès mai, ils sont nourris par le goutte à goutte commun",
+"src": "Votre réponse du 30/12",
+"id": "sol-127"
+},
+{
+"v": "Verger 1",
+"p": "avril",
+"g": "Jeunes sekasli et cédratiers",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "84",
+"n": "60",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Dose des clémentiniers. Dès mai, ils sont nourris par le goutte à goutte commun",
+"src": "Votre réponse du 30/12",
+"id": "sol-128"
+},
+{
+"v": "Verger 1",
+"p": "avril",
+"g": "Jeunes sekasli et cédratiers",
+"e": "K",
+"en": "Sulfate de potasse 50 %",
+"d": "53",
+"n": "60",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Dose des clémentiniers. Dès mai, ils sont nourris par le goutte à goutte commun",
+"src": "Votre réponse du 30/12",
+"id": "sol-129"
+},
+{
+"v": "Verger 2",
+"p": "avril",
+"g": "Clémentiniers nouveaux",
+"e": "P",
+"en": "DAP 18-46",
+"d": "73",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "73 g par mois, en couronne à 30–40 cm du tronc, légèrement enfoui puis arrosé. Jamais dans le goutte à goutte",
+"src": "Votre message du 30/12",
+"pg": "B",
+"id": "sol-130"
+},
+{
+"v": "Verger 2",
+"p": "mai",
+"g": "Clémentiniers nouveaux",
+"e": "P",
+"en": "DAP 18-46",
+"d": "73",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "73 g par mois, en couronne à 30–40 cm du tronc, légèrement enfoui puis arrosé. Jamais dans le goutte à goutte",
+"src": "Votre message du 30/12",
+"pg": "B",
+"id": "sol-131"
+},
+{
+"v": "Verger 2",
+"p": "février",
+"g": "Clémentiniers nouveaux",
+"e": "N",
+"en": "Ammonitre 33 %",
+"d": "24",
+"n": "330",
+"t": "",
+"mo": "Granulés au sol",
+"rq": "Programme B",
+"src": "Votre message du 30/12",
+"pg": "B",
+"id": "sol-132"
+}
+],
+"v": 1,
+"cal": 1,
+"calc": 1
+},
+"conv": {
+"id": "conv",
+"title": "Conversions utilisées",
+"intro": "Pour passer de l’unité fertilisante à l’engrais acheté.",
+"cols": [
+[
+"k",
+"De"
+],
+[
+"x",
+"Vers"
+],
+[
+"f",
+"Facteur"
+],
+[
+"rq",
+"Précision"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"k": "N pur",
+"x": "Ammonitre 33 %",
+"f": "× 3",
+"rq": "",
+"src": "Vos notes PDF",
+"id": "conv-001"
+},
+{
+"k": "K₂O",
+"x": "Potasse à 50 %",
+"f": "× 2",
+"rq": "",
+"src": "Votre Excel 2027",
+"id": "conv-002"
+},
+{
+"k": "K₂O",
+"x": "Potasse à 60 %",
+"f": "÷ 0,6",
+"rq": "Souvent du chlorure de potasse : à éviter avec votre eau, déjà chargée en chlorures. Lire l’étiquette",
+"src": "Vos notes PDF",
+"id": "conv-003"
+},
+{
+"k": "P₂O₅",
+"x": "Acide phosphorique 85 %",
+"f": "× 1,64",
+"rq": "85 % de H₃PO₄ = 61,6 % de P₂O₅",
+"src": "Vos notes PDF",
+"id": "conv-004"
+},
+{
+"k": "P₂O₅",
+"x": "DAP",
+"f": "× 2,17",
+"rq": "100 g de P₂O₅ = 217 g. Le DAP apporte aussi 18 % d’azote",
+"src": "Vos notes PDF",
+"id": "conv-005"
+},
+{
+"k": "Acide phosphorique, kg",
+"x": "litres",
+"f": "10 kg ≈ 7 L",
+"rq": "",
+"src": "Votre Excel 2026",
+"id": "conv-006"
+}
+]
+},
+"besoins": {
+"id": "besoins",
+"title": "Besoins annuels des jeunes arbres",
+"intro": "En grammes par arbre et par an, unités pures.",
+"cols": [
+[
+"c",
+"Culture"
+],
+[
+"a",
+"Âge"
+],
+[
+"n",
+"N"
+],
+[
+"p",
+"P₂O₅"
+],
+[
+"k",
+"K₂O"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"c": "Agrumes",
+"a": "1re année",
+"n": "70–140",
+"p": "35–135",
+"k": "70–175",
+"src": "Vos notes PDF",
+"id": "besoins-001"
+},
+{
+"c": "Agrumes",
+"a": "2e année",
+"n": "140–280",
+"p": "70–270",
+"k": "140–350",
+"src": "Vos notes PDF",
+"id": "besoins-002"
+},
+{
+"c": "Agrumes",
+"a": "3e année",
+"n": "210–420",
+"p": "105–405",
+"k": "210–525",
+"src": "Vos notes PDF",
+"id": "besoins-003"
+},
+{
+"c": "Oliviers",
+"a": "1re année",
+"n": "50",
+"p": "15",
+"k": "30",
+"src": "Vos notes PDF",
+"id": "besoins-004"
+},
+{
+"c": "Oliviers",
+"a": "2e année",
+"n": "100",
+"p": "25",
+"k": "50",
+"src": "Vos notes PDF",
+"id": "besoins-005"
+},
+{
+"c": "Oliviers",
+"a": "3e année",
+"n": "150",
+"p": "35",
+"k": "100",
+"src": "Vos notes PDF",
+"id": "besoins-006"
+},
+{
+"c": "Oliviers",
+"a": "4e année",
+"n": "200",
+"p": "50",
+"k": "150",
+"src": "Vos notes PDF",
+"id": "besoins-007"
+},
+{
+"c": "Agrumes, kg/ha",
+"a": "1 an",
+"n": "40–60",
+"p": "12–18",
+"k": "25–30",
+"src": "Votre Excel 2027 (image)",
+"id": "besoins-008"
+},
+{
+"c": "Agrumes, kg/ha",
+"a": "2 ans",
+"n": "70–80",
+"p": "20–25",
+"k": "40–70",
+"src": "Votre Excel 2027 (image)",
+"id": "besoins-009"
+},
+{
+"c": "Agrumes, kg/ha",
+"a": "3 ans",
+"n": "90–100",
+"p": "25–35",
+"k": "70–80",
+"src": "Votre Excel 2027 (image)",
+"id": "besoins-010"
+},
+{
+"c": "Agrumes, kg/ha",
+"a": "4 ans",
+"n": "110–120",
+"p": "35–45",
+"k": "80–100",
+"src": "Votre Excel 2027 (image)",
+"id": "besoins-011"
+},
+{
+"c": "Agrumes, kg/ha",
+"a": "5 ans et plus",
+"n": "120–140",
+"p": "45",
+"k": "120–140",
+"src": "Votre Excel 2027 (image)",
+"id": "besoins-012"
+}
+]
+},
+"repart": {
+"id": "repart",
+"title": "Répartition mensuelle et variantes de tonnage",
+"intro": "Pourcentages de vos notes ; kilos d’engrais des deux variantes de l’Excel pour le verger 1.",
+"cols": [
+[
+"p",
+"Mois"
+],
+[
+"n1",
+"N V1, %"
+],
+[
+"k1",
+"K V1, %"
+],
+[
+"n2",
+"N V2, %"
+],
+[
+"k2",
+"K V2, %"
+],
+[
+"a",
+"N 30 T"
+],
+[
+"b",
+"P 30 T"
+],
+[
+"c",
+"K 30 T"
+],
+[
+"d",
+"N 40 T"
+],
+[
+"e",
+"P 40 T"
+],
+[
+"f",
+"K 40 T"
+]
+],
+"rows": [
+{
+"p": "janvier",
+"n1": "5",
+"k1": "0",
+"n2": "0",
+"k2": "0",
+"a": "175",
+"b": "0",
+"c": "54,8",
+"d": "103,2",
+"e": "0",
+"f": "68,8",
+"id": "repart-001"
+},
+{
+"p": "février",
+"n1": "20",
+"k1": "10",
+"n2": "15",
+"k2": "10",
+"a": "0",
+"b": "15",
+"c": "0",
+"d": "0",
+"e": "20",
+"f": "0",
+"id": "repart-002"
+},
+{
+"p": "mars",
+"n1": "20",
+"k1": "10",
+"n2": "20",
+"k2": "15",
+"a": "259,7",
+"b": "15",
+"c": "137,6",
+"d": "103,2",
+"e": "20",
+"f": "137,6",
+"id": "repart-003"
+},
+{
+"p": "avril",
+"n1": "20",
+"k1": "15",
+"n2": "20",
+"k2": "15",
+"a": "0",
+"b": "15",
+"c": "0",
+"d": "0",
+"e": "20",
+"f": "0",
+"id": "repart-004"
+},
+{
+"p": "mai",
+"n1": "15",
+"k1": "15",
+"n2": "10",
+"k2": "10",
+"a": "97,5",
+"b": "15",
+"c": "90",
+"d": "130",
+"e": "20",
+"f": "120",
+"id": "repart-005"
+},
+{
+"p": "juin",
+"n1": "10",
+"k1": "10",
+"n2": "10",
+"k2": "15",
+"a": "65",
+"b": "10,4",
+"c": "60",
+"d": "86,7",
+"e": "13,9",
+"f": "80",
+"id": "repart-006"
+},
+{
+"p": "juillet",
+"n1": "5",
+"k1": "20",
+"n2": "5",
+"k2": "15",
+"a": "32,5",
+"b": "4,5",
+"c": "120",
+"d": "43,3",
+"e": "6",
+"f": "160",
+"id": "repart-007"
+},
+{
+"p": "août",
+"n1": "5",
+"k1": "15",
+"n2": "10",
+"k2": "10",
+"a": "32,5",
+"b": "4,5",
+"c": "90",
+"d": "43,3",
+"e": "6",
+"f": "120",
+"id": "repart-008"
+},
+{
+"p": "septembre",
+"n1": "0",
+"k1": "5",
+"n2": "10",
+"k2": "10",
+"a": "0",
+"b": "7,5",
+"c": "30",
+"d": "0",
+"e": "10",
+"f": "40",
+"id": "repart-009"
+},
+{
+"p": "octobre",
+"n1": "0",
+"k1": "0",
+"n2": "0",
+"k2": "0",
+"a": "0",
+"b": "10,4",
+"c": "0",
+"d": "0",
+"e": "13,9",
+"f": "0",
+"id": "repart-010"
+},
+{
+"p": "novembre",
+"n1": "0",
+"k1": "0",
+"n2": "0",
+"k2": "0",
+"a": "0",
+"b": "10,4",
+"c": "0",
+"d": "0",
+"e": "13,9",
+"f": "0",
+"id": "repart-011"
+},
+{
+"p": "décembre",
+"n1": "0",
+"k1": "0",
+"n2": "0",
+"k2": "0",
+"a": "0",
+"b": "0",
+"c": "0",
+"d": "0",
+"e": "0",
+"f": "0",
+"id": "repart-012"
+}
+]
+},
+"fol": {
+"id": "fol",
+"title": "Calendrier foliaire",
+"intro": "Les 100 agrumes adultes du verger 2 suivent les mêmes lignes que ceux du verger 1 : une ligne « vergers 1 et 2 » s’affiche dans les deux. La colonne « Rappel » commande le tableau de bord : Prévu, Si besoin, Ne pas faire.",
+"cols": [
+[
+"v",
+"Verger"
+],
+[
+"p",
+"Période"
+],
+[
+"g",
+"Arbres"
+],
+[
+"ra",
+"Rappel"
+],
+[
+"pr",
+"Produit"
+],
+[
+"ob",
+"Objectif"
+],
+[
+"do",
+"Dose"
+],
+[
+"q",
+"Quantité, verger 1"
+],
+[
+"c",
+"Conditions"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"v": "Verger 1",
+"p": "février",
+"pr": "Zn + B (stimulant)",
+"ob": "Préparer la floraison, surtout clémentiniers",
+"do": "",
+"q": "2 L",
+"c": "Avant floraison ; peut remplacer les acides aminés",
+"src": "Votre Excel 2027 et notes",
+"id": "fol-001",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "fin février à début mars",
+"pr": "20-20-20",
+"ob": "Soutien avant floraison",
+"do": "",
+"q": "2,2 kg",
+"c": "Ni calcium ni magnésium. Marqué « non réalisé » en 2026",
+"src": "Votre Excel 2027",
+"id": "fol-003",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "fin février à début mars",
+"pr": "Acides aminés",
+"ob": "Stimulation avant floraison",
+"do": "",
+"q": "1 L",
+"c": "Avec le traitement pucerons",
+"src": "Votre Excel 2027",
+"id": "fol-004",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "avril",
+"pr": "Acide gibbérellique",
+"ob": "Aider les jeunes clémentines à tenir",
+"do": "15–25 mg/L. Nombre de comprimés à fixer dès que leur concentration est connue",
+"q": "12 comprimés",
+"c": "Quand 50 à 80 % des pétales sont tombés. Regarder les arbres plutôt que la date. Pas d’huile dans les deux semaines avant ou après",
+"src": "Votre correction du 30/12",
+"id": "fol-005",
+"g": "Clémentiniers adultes (Cassar), vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "avril",
+"pr": "Zn + Mn foliaire",
+"ob": "Principal apport de zinc et manganèse",
+"do": "",
+"q": "4,5 L",
+"c": "Vers le 10 avril, aux deux tiers de la pousse, avec acides aminés",
+"src": "Votre Excel 2027",
+"id": "fol-006",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "avril",
+"pr": "Acides aminés",
+"ob": "Avant nouaison",
+"do": "",
+"q": "1 L",
+"c": "Ni cuivre, ni soufre, ni calcium, ni fongicide",
+"src": "Votre Excel 2027",
+"id": "fol-007",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "avril à mai",
+"pr": "20-20-20",
+"ob": "Après nouaison",
+"do": "",
+"q": "2,2 kg",
+"c": "Ni calcium ni magnésium",
+"src": "Votre Excel 2027",
+"id": "fol-008",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "mai",
+"pr": "Calcium foliaire",
+"ob": "Passage facultatif, à la chute des pétales",
+"do": "",
+"q": "",
+"c": "Seul. Utile si les fruits éclatent ou se conservent mal",
+"src": "Proposition Claude",
+"id": "fol-009",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "mai",
+"pr": "Acides aminés",
+"ob": "Développement du fruit",
+"do": "",
+"q": "1 L",
+"c": "À séparer du calcium",
+"src": "Votre Excel 2027",
+"id": "fol-010",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "juin",
+"pr": "Calcium foliaire",
+"ob": "Passage principal, fruit de 10 mm",
+"do": "",
+"q": "3 L",
+"c": "Seul",
+"src": "Votre réponse du 30/12",
+"id": "fol-011",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "juin",
+"pr": "Zn + Mn foliaire",
+"ob": "Remplace les sulfates au sol",
+"do": "",
+"q": "",
+"c": "",
+"src": "Votre réponse du 30/12",
+"id": "fol-012",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 2",
+"p": "mars à avril",
+"pr": "Zn + Mn foliaire",
+"ob": "Première pousse des clémentiniers",
+"do": "Dose de l’étiquette",
+"q": "",
+"c": "Aux deux tiers de la pousse, sur feuilles encore tendres",
+"src": "Proposition Claude",
+"id": "fol-014",
+"g": "Jeunes clémentiniers et oliviers",
+"ra": "Prévu"
+},
+{
+"v": "Verger 2",
+"p": "avril à juin",
+"pr": "Acides aminés",
+"ob": "Reprise après plantation ou stress",
+"do": "Dose basse de l’étiquette",
+"q": "",
+"c": "Seulement si les arbres poussent mal",
+"src": "Proposition Claude",
+"id": "fol-015",
+"g": "Jeunes clémentiniers",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 2",
+"p": "avril",
+"pr": "Acide gibbérellique",
+"ob": "Aucun la première année",
+"do": "",
+"q": "",
+"c": "Ne pas appliquer : on ne cherche pas de fruits sur ces plants",
+"src": "Proposition Claude",
+"id": "fol-016",
+"g": "Jeunes clémentiniers",
+"ra": "Ne pas faire"
+},
+{
+"v": "Verger 2",
+"p": "juin",
+"pr": "Zn + Mn foliaire",
+"ob": "Pousse d’été",
+"do": "Dose de l’étiquette",
+"q": "",
+"c": "Tôt le matin ou le soir",
+"src": "Proposition Claude",
+"id": "fol-017",
+"g": "Jeunes clémentiniers et oliviers",
+"ra": "Prévu"
+},
+{
+"v": "Verger 2",
+"p": "septembre",
+"pr": "Zn + Mn foliaire",
+"ob": "Pousse d’automne",
+"do": "Dose de l’étiquette",
+"q": "",
+"c": "",
+"src": "Proposition Claude",
+"id": "fol-018",
+"g": "Jeunes clémentiniers et oliviers",
+"ra": "Prévu"
+}
+],
+"v": 1,
+"cal": 1
+},
+"antag": {
+"id": "antag",
+"title": "Antagonismes et synergies entre éléments",
+"intro": "Couleurs de votre onglet « antag. et synergie », traduites en mots. Les cases blanches ne sont pas reprises.",
+"cols": [
+[
+"a",
+"Élément"
+],
+[
+"b",
+"Avec"
+],
+[
+"x",
+"Effet"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"a": "N",
+"b": "P",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-001"
+},
+{
+"a": "N",
+"b": "K",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-002"
+},
+{
+"a": "N",
+"b": "Fe",
+"x": "Antagonisme si excès",
+"src": "Votre Excel 2027",
+"id": "antag-003"
+},
+{
+"a": "N",
+"b": "Ca",
+"x": "Synergie",
+"src": "Votre Excel 2027",
+"id": "antag-004"
+},
+{
+"a": "N",
+"b": "Mg",
+"x": "Synergie",
+"src": "Votre Excel 2027",
+"id": "antag-005"
+},
+{
+"a": "P",
+"b": "N",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-006"
+},
+{
+"a": "P",
+"b": "Fe",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-007"
+},
+{
+"a": "P",
+"b": "Zn",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-008"
+},
+{
+"a": "P",
+"b": "Mn",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-009"
+},
+{
+"a": "K",
+"b": "N",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-010"
+},
+{
+"a": "K",
+"b": "Fe",
+"x": "Antagonisme si excès",
+"src": "Votre Excel 2027",
+"id": "antag-011"
+},
+{
+"a": "K",
+"b": "Zn",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-012"
+},
+{
+"a": "K",
+"b": "Ca",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-013"
+},
+{
+"a": "K",
+"b": "Mg",
+"x": "Antagonisme si excès",
+"src": "Votre Excel 2027",
+"id": "antag-014"
+},
+{
+"a": "Fe",
+"b": "P",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-015"
+},
+{
+"a": "Fe",
+"b": "Mn",
+"x": "Antagonisme si excès",
+"src": "Votre Excel 2027",
+"id": "antag-016"
+},
+{
+"a": "Fe",
+"b": "Ca",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-017"
+},
+{
+"a": "Zn",
+"b": "P",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-018"
+},
+{
+"a": "Zn",
+"b": "K",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-019"
+},
+{
+"a": "Zn",
+"b": "Fe",
+"x": "Antagonisme si excès",
+"src": "Votre Excel 2027",
+"id": "antag-020"
+},
+{
+"a": "Zn",
+"b": "Mg",
+"x": "Synergie",
+"src": "Votre Excel 2027",
+"id": "antag-021"
+},
+{
+"a": "Zn",
+"b": "pH élevé",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-022"
+},
+{
+"a": "Mn",
+"b": "P",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-023"
+},
+{
+"a": "Mn",
+"b": "Fe",
+"x": "Antagonisme si excès",
+"src": "Votre Excel 2027",
+"id": "antag-024"
+},
+{
+"a": "Mn",
+"b": "Ca",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-025"
+},
+{
+"a": "Mn",
+"b": "Mg",
+"x": "Synergie",
+"src": "Votre Excel 2027",
+"id": "antag-026"
+},
+{
+"a": "Mn",
+"b": "pH élevé",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-027"
+},
+{
+"a": "Ca",
+"b": "N",
+"x": "Synergie",
+"src": "Votre Excel 2027",
+"id": "antag-028"
+},
+{
+"a": "Ca",
+"b": "K",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-029"
+},
+{
+"a": "Ca",
+"b": "Fe",
+"x": "Antagonisme si excès",
+"src": "Votre Excel 2027",
+"id": "antag-030"
+},
+{
+"a": "Ca",
+"b": "Mn",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-031"
+},
+{
+"a": "Mg",
+"b": "N",
+"x": "Synergie",
+"src": "Votre Excel 2027",
+"id": "antag-032"
+},
+{
+"a": "Mg",
+"b": "K",
+"x": "Antagonisme",
+"src": "Votre Excel 2027",
+"id": "antag-033"
+},
+{
+"a": "Mg",
+"b": "Zn",
+"x": "Synergie",
+"src": "Votre Excel 2027",
+"id": "antag-034"
+},
+{
+"a": "Mg",
+"b": "Mn",
+"x": "Synergie",
+"src": "Votre Excel 2027",
+"id": "antag-035"
+}
+]
+},
+"mal": {
+"id": "mal",
+"title": "Maladies et ravageurs",
+"intro": "« Forte » et « moyenne » traduisent le rouge et l’orange de votre Excel : c’est mon interprétation.",
+"cols": [
+[
+"ty",
+"Type"
+],
+[
+"nom",
+"Nom"
+],
+[
+"p",
+"Période à risque"
+],
+[
+"pic",
+"Pression forte"
+],
+[
+"sy",
+"Signes à chercher"
+],
+[
+"vv",
+"Vergers"
+],
+[
+"ac",
+"Conduite"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"ty": "Ravageur",
+"nom": "Acariens (tétranyque tisserand, acarien rouge, acarien oriental)",
+"p": "janvier, avril à septembre",
+"pic": "juillet à septembre",
+"sy": "Feuilles bronzées ou grisées, toiles fines",
+"vv": "1 et 2",
+"ac": "Regarder la face inférieure des feuilles à la loupe. Une étude tunisienne note des pics dès février, mars et avril",
+"src": "Votre Excel + étude 2022",
+"id": "mal-001"
+},
+{
+"ty": "Ravageur",
+"nom": "Mineuse des agrumes",
+"p": "juin à octobre",
+"pic": "juin à octobre",
+"sy": "Galeries argentées, jeunes feuilles enroulées",
+"vv": "2 surtout",
+"ac": "Prioritaire sur les jeunes plants ; rarement utile de traiter les adultes",
+"src": "Votre Excel + CIRAD",
+"id": "mal-002"
+},
+{
+"ty": "Ravageur",
+"nom": "Pucerons (vert des agrumes, du cotonnier)",
+"p": "mars à mai",
+"pic": "mars à mai",
+"sy": "Pousses recroquevillées, miellat, fourmis",
+"vv": "1 et 2",
+"ac": "Surveiller aussi la pousse d’automne. Deux espèces fréquentes transmettent la tristeza",
+"src": "Votre Excel + étude Cap Bon",
+"id": "mal-003"
+},
+{
+"ty": "Ravageur",
+"nom": "Cochenilles (noire, farineuse, australienne)",
+"p": "janvier, mai à septembre",
+"pic": "juillet à septembre",
+"sy": "Boucliers ou amas cotonneux, miellat, fumagine",
+"vv": "1 et 2",
+"ac": "Viser les jeunes larves ; identifier l’espèce car les produits diffèrent",
+"src": "Votre Excel 2027",
+"id": "mal-004"
+},
+{
+"ty": "Ravageur",
+"nom": "Pou de Californie",
+"p": "janvier, mai à septembre",
+"pic": "juillet à septembre",
+"sy": "Petits boucliers rouges sur fruits, feuilles, rameaux",
+"vv": "1 surtout",
+"ac": "Huile en hiver, puis viser la sortie des larves",
+"src": "Votre Excel 2027",
+"id": "mal-005"
+},
+{
+"ty": "Ravageur",
+"nom": "Cératite (mouche méditerranéenne)",
+"p": "août à décembre",
+"pic": "septembre à novembre",
+"sy": "Piqûres, fruits qui tombent, larves dans la pulpe",
+"vv": "1",
+"ac": "Déplacements sur de longues distances : la lutte aérienne de l’État est essentielle. En complément : pièges, ramassage et destruction des fruits tombés. Seuil FAO : 3 mâles ou 1 femelle par piège et par jour",
+"src": "FAO + Votre réponse du 30/12",
+"id": "mal-006"
+},
+{
+"ty": "Ravageur",
+"nom": "Aleurode floconneux",
+"p": "mai à octobre",
+"pic": "",
+"sy": "Amas laineux et miellat sous les feuilles",
+"vv": "1 et 2",
+"ac": "Préserver les auxiliaires",
+"src": "Connaissance générale, à valider",
+"id": "mal-007"
+},
+{
+"ty": "Ravageur",
+"nom": "Teigne du citronnier",
+"p": "avril à juin, septembre à octobre",
+"pic": "",
+"sy": "Fleurs et jeunes fruits rongés, fils de soie",
+"vv": "1 : citronniers",
+"ac": "Surveiller la floraison",
+"src": "Connaissance générale, à valider",
+"id": "mal-008"
+},
+{
+"ty": "Ravageur",
+"nom": "Escargots et limaces",
+"p": "octobre à avril",
+"pic": "",
+"sy": "Feuilles et écorce tendre rongées",
+"vv": "2 surtout",
+"ac": "Dégager le pied des plants",
+"src": "Connaissance générale, à valider",
+"id": "mal-009"
+},
+{
+"ty": "Maladie",
+"nom": "Anthracnose, dessèchement des rameaux",
+"p": "janvier, avril",
+"pic": "",
+"sy": "Rameaux secs, taches noires sur feuilles ou rameaux",
+"vv": "1",
+"ac": "Tailler et sortir le bois mort ; préventif en hiver et après floraison",
+"src": "Votre Excel 2027",
+"id": "mal-010"
+},
+{
+"ty": "Maladie",
+"nom": "Taches noires (black spot)",
+"p": "avril à août",
+"pic": "juin à juillet",
+"sy": "Taches rondes à centre clair sur fruits",
+"vv": "1 et 2",
+"ac": "Déclaration immédiate obligatoire au moindre soupçon (arrêté du 27/11/2020). Présente dans le gouvernorat de Nabeul",
+"src": "Votre Excel + arrêté + OEPP",
+"id": "mal-011"
+},
+{
+"ty": "Maladie",
+"nom": "Gommose (Phytophthora)",
+"p": "octobre à avril",
+"pic": "",
+"sy": "Gomme et écorce brune au collet",
+"vv": "1 et 2",
+"ac": "Collet dégagé et sec, goutteurs éloignés du tronc",
+"src": "Connaissance générale, à valider",
+"id": "mal-012"
+},
+{
+"ty": "Maladie",
+"nom": "Tristeza (virus)",
+"p": "toute l’année",
+"pic": "",
+"sy": "Dépérissement, feuillage clairsemé",
+"vv": "1 et 2",
+"ac": "Pas de traitement : plants certifiés, lutte contre les pucerons, arrachage selon le CRDA",
+"src": "Connaissance générale, à valider",
+"id": "mal-013"
+},
+{
+"ty": "Maladie",
+"nom": "Mal secco",
+"p": "novembre à mars",
+"pic": "",
+"sy": "Rameaux qui sèchent depuis le haut, bois orangé",
+"vv": "1 : citronniers",
+"ac": "Couper loin sous l’atteinte et brûler ; éviter les blessures en hiver",
+"src": "Connaissance générale, à valider",
+"id": "mal-014"
+},
+{
+"ty": "Maladie",
+"nom": "Fumagine",
+"p": "juin à octobre",
+"pic": "",
+"sy": "Dépôt noir sur feuilles et fruits",
+"vv": "1 et 2",
+"ac": "Conséquence du miellat : traiter les insectes responsables",
+"src": "Connaissance générale, à valider",
+"id": "mal-015"
+},
+{
+"ty": "Maladie",
+"nom": "Pourritures de conservation (Penicillium)",
+"p": "octobre à avril",
+"pic": "",
+"sy": "Moisissure verte ou bleue après récolte",
+"vv": "1",
+"ac": "Récolter à sec, sans blessure",
+"src": "Connaissance générale, à valider",
+"id": "mal-016"
+}
+],
+"cal": 1
+},
+"trait": {
+"id": "trait",
+"title": "Calendrier des traitements",
+"intro": "Les 100 agrumes adultes du verger 2 suivent les mêmes lignes que ceux du verger 1 : une ligne « vergers 1 et 2 » s’affiche dans les deux. La colonne « Rappel » commande le tableau de bord : Prévu, Si besoin, Ne pas faire.",
+"cols": [
+[
+"v",
+"Verger"
+],
+[
+"p",
+"Période"
+],
+[
+"g",
+"Arbres"
+],
+[
+"ra",
+"Rappel"
+],
+[
+"ci",
+"Cible"
+],
+[
+"pr",
+"Produit"
+],
+[
+"do",
+"Dose"
+],
+[
+"co",
+"Conditions"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"v": "Verger 1",
+"p": "janvier",
+"ci": "Anthracnose, hiver, situation normale",
+"pr": "Cuivre classique + huile blanche",
+"do": "500 g + 1 L /100 L",
+"co": "5,5 kg de cuivre et 11 L d’huile pour 1 100 L",
+"src": "Vos notes + Votre réponse du 30/12",
+"id": "trait-001",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Au choix : traitement d’hiver"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"ci": "Hiver, infestation constatée : option 1",
+"pr": "Cuivre classique + huile blanche",
+"do": "500 g + 1,5 L /100 L",
+"co": "",
+"src": "Vos notes PDF",
+"id": "trait-002",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Au choix : traitement d’hiver"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"ci": "Hiver, infestation constatée : option 2",
+"pr": "Cuivre + huile + BRAI (pyriproxyfène)",
+"do": "500 g + 1 L + 50 mL /100 L",
+"co": "",
+"src": "Vos notes PDF",
+"id": "trait-003",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Au choix : traitement d’hiver"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"ci": "Hiver, infestation constatée : option 3",
+"pr": "Cuivre + huile + Straphos / mancozèbe",
+"do": "500 g + 1 L + 150 ? /100 L",
+"co": "Mancozèbe : importation réservée aux campagnes de l’État. Je conseille les options 1 ou 2",
+"src": "Vos notes PDF",
+"id": "trait-004",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Au choix : traitement d’hiver"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"ci": "Hiver, infestation constatée : option 4",
+"pr": "Cuivre + huile + Applaud ou Proximo",
+"do": "500 g + 1 L + 50 ? mL /100 L",
+"co": "Faible dose",
+"src": "Vos notes PDF",
+"id": "trait-005",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Au choix : traitement d’hiver"
+},
+{
+"v": "Verger 1",
+"p": "fin février à début mars",
+"ci": "Fongicide systémique avant floraison",
+"pr": "Méthyl-thiophanate",
+"do": "",
+"co": "En prévision des chutes de feuilles ; avant ou après floraison ?",
+"src": "Vos notes PDF",
+"id": "trait-006",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "fin février à début mars",
+"ci": "Gommose",
+"pr": "Lotus (équivalent Aliette)",
+"do": "",
+"co": "Pas tous les ans",
+"src": "Vos notes PDF",
+"id": "trait-007",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "fin février à début mars",
+"ci": "Anthracnose, préventif",
+"pr": "Cuivre, à la place du mancozèbe",
+"do": "Dose de l’étiquette",
+"co": "De contact, préventif. Pas le même jour que les acides aminés ou le 20-20-20",
+"src": "Proposition Claude",
+"id": "trait-008",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "mars à mai",
+"ci": "Pucerons",
+"pr": "Mospilan (acétamipride)",
+"do": "12,5 mL /100 L",
+"co": "À la place de Prisma. Closer écarté, trop cher. Si un deuxième passage est nécessaire, changer de famille : lambda-cyhalothrine (Kaiso). Jamais sur fleurs ouvertes",
+"src": "Votre réponse du 30/12",
+"id": "trait-009",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "avril",
+"ci": "Anthracnose, préventif après chute des pétales",
+"pr": "Sinstar (azoxystrobine), systémique",
+"do": "À demander au revendeur",
+"co": "Après la chute des pétales. Homologation sur agrumes non trouvée : à confirmer",
+"src": "Proposition Claude",
+"id": "trait-010",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "avril",
+"ci": "Anthracnose, curatif",
+"pr": "Black Panther (azoxystrobine + difénoconazole), systémique",
+"do": "À demander au revendeur",
+"co": "À la place d’un Sinstar, pas en plus. Applaud retiré : c’est un insecticide. Homologation sur agrumes non trouvée",
+"src": "Vos notes PDF",
+"id": "trait-011",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "fin avril à début mai",
+"ci": "Acariens, préventif",
+"pr": "Abamectine",
+"do": "40 mL /100 L",
+"co": "",
+"src": "Vos notes PDF",
+"id": "trait-012",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "début mai",
+"ci": "Cochenilles, si attaque",
+"pr": "Applaud ou Proximo + huile blanche",
+"do": "",
+"co": "Au moins 3 semaines avant le soufre de fin mai",
+"src": "Vos notes PDF",
+"id": "trait-013",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "fin mai à début juin",
+"ci": "Acariens",
+"pr": "Soufre mouillable",
+"do": "400 g /100 L",
+"co": "Seul. Trois semaines d’écart avec toute huile",
+"src": "Vos notes PDF",
+"id": "trait-014",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "fin juin à début juillet",
+"ci": "Cochenilles",
+"pr": "Applaud ou Proximo + huile blanche",
+"do": "",
+"co": "Décalé : au moins 3 semaines après le soufre. Un autre jour que le cuivre",
+"src": "Votre réponse du 30/12",
+"id": "trait-015",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "mi-juin",
+"ci": "Acariens, curatif",
+"pr": "Abamectine ou spirodiclofène",
+"do": "60 mL /100 L (abamectine)",
+"co": "",
+"src": "Vos notes PDF",
+"id": "trait-016",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "fin juin",
+"ci": "Taches noires",
+"pr": "Cuivre + huile blanche",
+"do": "200 g + 400 mL /100 L",
+"co": "Au moins 3 semaines après le soufre, à cause de l’huile",
+"src": "Vos notes PDF",
+"id": "trait-017",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "juin à juillet",
+"ci": "Taches noires",
+"pr": "Cuivre, puis Sinstar",
+"do": "",
+"co": "À 10 jours d’intervalle. Deux passages d’azoxystrobine au plus par an, Black Panther compris. Pas d’huile avant fin juin",
+"src": "Votre Excel 2027",
+"id": "trait-018",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "juillet",
+"ci": "Cochenilles",
+"pr": "Movento",
+"do": "",
+"co": "Closer écarté, trop cher",
+"src": "Votre réponse du 30/12",
+"id": "trait-019",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "août",
+"ci": "Taches noires",
+"pr": "Cuivre",
+"do": "200 g /100 L",
+"co": "Pyrical et Zatest retirés : le premier est un insecticide (chlorpyriphos), le second du mancozèbe",
+"src": "Proposition Claude",
+"id": "trait-020",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Prévu"
+},
+{
+"v": "Verger 1",
+"p": "août",
+"ci": "Acariens, curatif",
+"pr": "Abamectine",
+"do": "",
+"co": "",
+"src": "Votre Excel 2027",
+"id": "trait-021",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "août à décembre",
+"ci": "Cératite",
+"pr": "Pièges à attractif alimentaire, en complément",
+"do": "40 à 100 pièges/ha selon le modèle",
+"co": "Limite la pression sans remplacer la campagne aérienne. À essayer sur les clémentiniers",
+"src": "Proposition Claude",
+"id": "trait-022",
+"g": "Adultes, vergers 1 et 2",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 2",
+"p": "janvier à mars",
+"ci": "Escargots, gommose",
+"pr": "Surveillance du collet",
+"do": "",
+"co": "Pied dégagé, pas de goutteur contre le tronc",
+"src": "Proposition Claude",
+"id": "trait-023",
+"g": "Jeunes clémentiniers",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 2",
+"p": "mars à mai",
+"ci": "Pucerons",
+"pr": "Acétamipride, si colonies",
+"do": "12,5 mL /100 L",
+"co": "Tolérer quelques foyers",
+"src": "Proposition Claude",
+"id": "trait-024",
+"g": "Jeunes clémentiniers",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 2",
+"p": "avril, juillet, octobre à novembre",
+"ci": "Gommose",
+"pr": "Foséthyl-aluminium, si symptômes",
+"do": "250 g /100 L",
+"co": "Calendrier de l’étiquette Filal Plus",
+"src": "Proposition Claude",
+"id": "trait-025",
+"g": "Jeunes clémentiniers",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 2",
+"p": "mai à octobre",
+"ci": "Mineuse",
+"pr": "Badigeonnage du tronc à l’acétamipride",
+"do": "1 à 2 mL/arbre",
+"co": "Usage homologué sur arbres de moins de 4 ans",
+"src": "Proposition Claude",
+"id": "trait-026",
+"g": "Jeunes clémentiniers",
+"ra": "Prévu"
+},
+{
+"v": "Verger 2",
+"p": "juin à octobre",
+"ci": "Mineuse, relais",
+"pr": "Abamectine + huile d’été",
+"do": "40 mL + 400 mL /100 L",
+"co": "Sur les pousses tendres, hors forte chaleur",
+"src": "Proposition Claude",
+"id": "trait-027",
+"g": "Jeunes clémentiniers",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 2",
+"p": "juin à septembre",
+"ci": "Acariens",
+"pr": "Abamectine, si attaque",
+"do": "60 mL /100 L",
+"co": "",
+"src": "Proposition Claude",
+"id": "trait-028",
+"g": "Jeunes clémentiniers",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Adultes, vergers 1 et 2",
+"ci": "Hiver, fruits encore sur l’arbre",
+"pr": "Héliocuivre seul",
+"do": "Dose de l’étiquette",
+"co": "Sans huile. Ne tache pas les fruits",
+"src": "Votre réponse du 30/12",
+"id": "trait-029",
+"ra": "Au choix : traitement d’hiver"
+},
+{
+"v": "Verger 1",
+"p": "janvier",
+"g": "Adultes, vergers 1 et 2",
+"ci": "Hiver, complément à l’Héliocuivre",
+"pr": "Huile blanche seule",
+"do": "1 L /100 L",
+"co": "Un autre jour ; délai à lire sur l’étiquette de l’Héliocuivre",
+"src": "Votre réponse du 30/12",
+"id": "trait-030",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 1",
+"p": "fin septembre à octobre",
+"g": "Adultes, vergers 1 et 2",
+"ci": "Cératite",
+"pr": "Insecticide homologué au choix : Sial ME ou autre",
+"do": "Celle de l’étiquette",
+"co": "Plusieurs passages, en changeant de famille : par exemple Spintor en appât. Jusqu’à mi-novembre en 2026. Respecter le délai avant récolte",
+"src": "Votre réponse du 30/12",
+"id": "trait-031",
+"ra": "Prévu"
+},
+{
+"v": "Verger 2",
+"p": "mars, octobre à novembre",
+"g": "Jeunes oliviers",
+"ci": "Œil de paon",
+"pr": "Cuivre, si taches rondes sur feuilles",
+"do": "Dose de l’étiquette",
+"co": "",
+"src": "Proposition Claude",
+"id": "trait-032",
+"ra": "Si besoin"
+},
+{
+"v": "Verger 2",
+"p": "avril à septembre",
+"g": "Jeunes oliviers",
+"ci": "Pyrale et psylle sur jeunes pousses",
+"pr": "Surveillance",
+"do": "",
+"co": "La mineuse des agrumes n’attaque pas l’olivier",
+"src": "Proposition Claude",
+"id": "trait-033",
+"ra": "Si besoin"
+}
+],
+"v": 1,
+"cal": 1
+},
+"prod": {
+"id": "prod",
+"title": "Produits homologués sur agrumes",
+"intro": "Regroupés par matière active, d’après la liste officielle de décembre 2022. À confirmer sur l’édition du 16 juillet 2025, que je n’ai pas pu ouvrir.",
+"cols": [
+[
+"ci",
+"Cible"
+],
+[
+"ma",
+"Matière active"
+],
+[
+"nc",
+"Noms commerciaux"
+],
+[
+"do",
+"Dose /100 L"
+],
+[
+"p",
+"Période d’emploi"
+],
+[
+"li",
+"Limites"
+],
+[
+"st2",
+"Situation"
+]
+],
+"rows": [
+{
+"ci": "Acariens",
+"ma": "Abamectine 18 g/L",
+"nc": "Vertimec, Numectin, Actrose, Tina, Mectine Pro, Potenza, Aakomectine, Transact",
+"do": "60 mL (Romectin : 25 mL)",
+"p": "avril à septembre",
+"li": "",
+"st2": "Homologué",
+"id": "prod-001"
+},
+{
+"ci": "Acariens",
+"ma": "Abamectine 84 g/L",
+"nc": "Agrimec Gold",
+"do": "15 mL",
+"p": "avril à septembre",
+"li": "Au moins 125 mL/ha",
+"st2": "Homologué",
+"id": "prod-002"
+},
+{
+"ci": "Acariens",
+"ma": "Spirodiclofène",
+"nc": "Bolido, Envidor, Spiridor, Askari, Spider Extra",
+"do": "40 mL",
+"p": "mai à septembre",
+"li": "Askari : 14 jours avant récolte",
+"st2": "Homologué",
+"id": "prod-003"
+},
+{
+"ci": "Acariens",
+"ma": "Hexythiazox",
+"nc": "Jalisco, Diablo, Cesar",
+"do": "50 g",
+"p": "avril à juin",
+"li": "",
+"st2": "Homologué",
+"id": "prod-004"
+},
+{
+"ci": "Acariens",
+"ma": "Hexythiazox 258,7 g/L",
+"nc": "Acrux, Diablo Max",
+"do": "20 mL",
+"p": "avril à juin",
+"li": "Diablo Max : 28 jours avant récolte",
+"st2": "Homologué",
+"id": "prod-005"
+},
+{
+"ci": "Acariens",
+"ma": "Hexythiazox + abamectine",
+"nc": "Rocinante",
+"do": "0,75 L/ha",
+"p": "avril à septembre",
+"li": "",
+"st2": "Homologué",
+"id": "prod-006"
+},
+{
+"ci": "Acariens",
+"ma": "Bifénazate",
+"nc": "Floramite, Comite 240",
+"do": "60 mL",
+"p": "mai à septembre",
+"li": "Banter : 100 g ; Acramite : 100 mL",
+"st2": "Homologué",
+"id": "prod-007"
+},
+{
+"ci": "Acariens",
+"ma": "Spiromésifène",
+"nc": "Oberon",
+"do": "50 mL",
+"p": "mai à septembre",
+"li": "",
+"st2": "Homologué",
+"id": "prod-008"
+},
+{
+"ci": "Acariens",
+"ma": "Tébufenpyrad",
+"nc": "Masai",
+"do": "50 g",
+"p": "mai à septembre",
+"li": "",
+"st2": "Homologué",
+"id": "prod-009"
+},
+{
+"ci": "Acariens",
+"ma": "Cyflumétofène",
+"nc": "Danitranger",
+"do": "100 mL",
+"p": "mai à septembre",
+"li": "Velar : 1 L/ha, 2 applications",
+"st2": "Homologué",
+"id": "prod-010"
+},
+{
+"ci": "Acariens",
+"ma": "Huile de paraffine",
+"nc": "Ovipron Top",
+"do": "1,5 L",
+"p": "janvier à février",
+"li": "20 jours avant récolte",
+"st2": "Homologué",
+"id": "prod-011"
+},
+{
+"ci": "Mineuse",
+"ma": "Abamectine + huile",
+"nc": "Valmec, Timectin, Vertimec et équivalents",
+"do": "40 mL + 400 mL",
+"p": "juin à octobre",
+"li": "Valmec : 2 passages à 15–21 jours",
+"st2": "Homologué",
+"id": "prod-012"
+},
+{
+"ci": "Mineuse, pucerons",
+"ma": "Acétamipride 200 g/L",
+"nc": "Mospilan 20 SL, Escort",
+"do": "Mineuse 30 mL, pucerons 12,5 mL",
+"p": "mars à octobre",
+"li": "Badigeonnage du tronc, 1–2 mL/arbre, avant 4 ans",
+"st2": "Homologué",
+"id": "prod-013"
+},
+{
+"ci": "Mineuse",
+"ma": "Acétamipride 70 %",
+"nc": "Acetade Fort, Polysect",
+"do": "40 g",
+"p": "juin à octobre",
+"li": "",
+"st2": "Homologué",
+"id": "prod-014"
+},
+{
+"ci": "Mineuse, pucerons",
+"ma": "Imidaclopride 200 g/L",
+"nc": "Prisma, Confidor, Nuprid, Spector…",
+"do": "60 mL",
+"p": "mars à octobre",
+"li": "Réservé aux campagnes nationales depuis le 13/07/2023",
+"st2": "Restreint",
+"id": "prod-015"
+},
+{
+"ci": "Mineuse",
+"ma": "Imidaclopride 70 %",
+"nc": "Finito, Imigo",
+"do": "15 g",
+"p": "juin à octobre",
+"li": "La restriction lue vise la forme 200 g/L",
+"st2": "À vérifier",
+"id": "prod-016"
+},
+{
+"ci": "Mineuse",
+"ma": "Huile minérale",
+"nc": "SunOil, AgroHuile, Oviphyt, Citrole, PetrOil",
+"do": "1 L seule, 0,4 L associée",
+"p": "juin à octobre",
+"li": "",
+"st2": "Homologué",
+"id": "prod-017"
+},
+{
+"ci": "Mineuse",
+"ma": "Pyréthrines",
+"nc": "Piretro Verde",
+"do": "160 mL",
+"p": "juin à octobre",
+"li": "3 passages à 7 jours",
+"st2": "Homologué",
+"id": "prod-018"
+},
+{
+"ci": "Pucerons",
+"ma": "Sulfoxaflor",
+"nc": "Closer",
+"do": "12,5 mL",
+"p": "mars à mai",
+"li": "Hors floraison",
+"st2": "Homologué",
+"id": "prod-019"
+},
+{
+"ci": "Pucerons",
+"ma": "Lambda-cyhalothrine 5 %",
+"nc": "Kaiso, Kempo",
+"do": "200 g/ha",
+"p": "mars à mai",
+"li": "Tue aussi les auxiliaires",
+"st2": "Homologué",
+"id": "prod-020"
+},
+{
+"ci": "Cochenilles",
+"ma": "Spirotétramate",
+"nc": "Movento",
+"do": "120 mL",
+"p": "mai à août",
+"li": "1,2 L/ha",
+"st2": "Homologué",
+"id": "prod-021"
+},
+{
+"ci": "Cochenilles",
+"ma": "Sulfoxaflor",
+"nc": "Closer",
+"do": "20 mL",
+"p": "mai à août",
+"li": "",
+"st2": "Homologué",
+"id": "prod-022"
+},
+{
+"ci": "Cochenille australienne",
+"ma": "Pyriproxyfène",
+"nc": "BRAI",
+"do": "50 mL",
+"p": "mai à juin",
+"li": "2 applications au plus par cycle. Confirmé dans l’édition 2025",
+"st2": "Homologué",
+"id": "prod-023"
+},
+{
+"ci": "Cochenille australienne",
+"ma": "Pyriproxyfène",
+"nc": "Proximo, Proxygold",
+"do": "50 mL",
+"p": "mai à juin",
+"li": "Proximo : 1 application par campagne",
+"st2": "Homologué",
+"id": "prod-024"
+},
+{
+"ci": "Cochenille farineuse",
+"ma": "Acétamipride + pyriproxyfène",
+"nc": "Canvion",
+"do": "40 mL",
+"p": "mai à août",
+"li": "",
+"st2": "Homologué",
+"id": "prod-025"
+},
+{
+"ci": "Cochenille farineuse",
+"ma": "Pyrifluquinazon",
+"nc": "Rycar",
+"do": "25 mL",
+"p": "mai à août",
+"li": "",
+"st2": "Homologué",
+"id": "prod-026"
+},
+{
+"ci": "Cochenille farineuse",
+"ma": "Dinotéfurane",
+"nc": "Starkel",
+"do": "75 g",
+"p": "mai à août",
+"li": "",
+"st2": "Homologué",
+"id": "prod-027"
+},
+{
+"ci": "Cochenille farineuse",
+"ma": "Huile paraffinique",
+"nc": "Laincoil (15 L/ha), Agroil Bleu (20 L/ha)",
+"do": "voir par hectare",
+"p": "janvier à février",
+"li": "",
+"st2": "Homologué",
+"id": "prod-028"
+},
+{
+"ci": "Pou de Californie",
+"ma": "Huile paraffinique",
+"nc": "Plant Oleo",
+"do": "1,5 L",
+"p": "janvier à février, juin",
+"li": "",
+"st2": "Homologué",
+"id": "prod-029"
+},
+{
+"ci": "Cochenille noire",
+"ma": "Deltaméthrine",
+"nc": "Decis, Deltacal, Fruithrine, Delta",
+"do": "50 mL",
+"p": "mai à juillet",
+"li": "Tue aussi les auxiliaires",
+"st2": "Homologué",
+"id": "prod-030"
+},
+{
+"ci": "Cochenilles",
+"ma": "Chlorpyriphos-éthyl",
+"nc": "Charter, Pyriban",
+"do": "150 mL",
+"p": "",
+"li": "Réservé aux campagnes nationales depuis le 22/12/2023",
+"st2": "Restreint",
+"id": "prod-031"
+},
+{
+"ci": "Cératite",
+"ma": "Pièges et attractifs",
+"nc": "Ceratrap (100/ha), Merceratite Key (40/ha), Magnet Med (50/ha), Pherosan (40/ha)",
+"do": "par hectare",
+"p": "août à décembre",
+"li": "Pherosan : poser avant véraison, dure 120 jours",
+"st2": "Homologué",
+"id": "prod-032"
+},
+{
+"ci": "Cératite",
+"ma": "Protéines hydrolysées",
+"nc": "CeraBait, Biobait",
+"do": "300 mL ; 1,25 L",
+"p": "août à décembre",
+"li": "CeraBait : 200 mL si mélangé à un insecticide",
+"st2": "Homologué",
+"id": "prod-033"
+},
+{
+"ci": "Cératite",
+"ma": "Spinosad en appât",
+"nc": "Spintor 0,24 CB",
+"do": "1 L/ha",
+"p": "août à décembre",
+"li": "Traitement localisé",
+"st2": "Homologué",
+"id": "prod-034"
+},
+{
+"ci": "Cératite",
+"ma": "Lambda-cyhalothrine 2,5 %",
+"nc": "Judo, Power",
+"do": "75 g",
+"p": "août à novembre",
+"li": "",
+"st2": "Homologué",
+"id": "prod-035"
+},
+{
+"ci": "Cératite",
+"ma": "Étofenprox",
+"nc": "Trebon",
+"do": "100 mL",
+"p": "août à novembre",
+"li": "Protection 7 à 10 jours",
+"st2": "Homologué",
+"id": "prod-036"
+},
+{
+"ci": "Cératite",
+"ma": "Phosmet",
+"nc": "Imidan, Foslete",
+"do": "100 g",
+"p": "août à novembre",
+"li": "28 jours avant récolte (Imidan), 1 application par an (Foslete)",
+"st2": "Homologué",
+"id": "prod-037"
+},
+{
+"ci": "Cératite",
+"ma": "Malathion",
+"nc": "Fyfanon",
+"do": "500 mL/ha",
+"p": "",
+"li": "Réservé aux campagnes nationales depuis le 13/07/2023",
+"st2": "Restreint",
+"id": "prod-038"
+},
+{
+"ci": "Teigne du citronnier",
+"ma": "Bacillus thuringiensis",
+"nc": "Bactospine",
+"do": "75 g",
+"p": "avril à juin",
+"li": "",
+"st2": "Homologué",
+"id": "prod-039"
+},
+{
+"ci": "Gommose",
+"ma": "Foséthyl-aluminium",
+"nc": "Aliette Express, Lotus, Filal, Alial, Keyfol, Allum, Alu-Vite",
+"do": "250 g",
+"p": "avril, juillet, octobre à novembre",
+"li": "3 traitements (Filal Plus)",
+"st2": "Homologué",
+"id": "prod-040"
+},
+{
+"ci": "Taches noires",
+"ma": "Cuivre",
+"nc": "Produit exact à lire sur la liste",
+"do": "200 g",
+"p": "mai à août",
+"li": "Après floraison ; 700 à 1 000 L/ha",
+"st2": "À vérifier",
+"id": "prod-041"
+},
+{
+"ci": "Taches noires",
+"ma": "Mancozèbe 80 %",
+"nc": "",
+"do": "",
+"p": "",
+"li": "Réservé aux campagnes nationales contre les taches noires depuis le 13/07/2023",
+"st2": "Restreint",
+"id": "prod-042"
+},
+{
+"ci": "Après récolte",
+"ma": "Thiophanate-méthyl",
+"nc": "Methyl-T, Aurige, Rachet, Segnor",
+"do": "250 g",
+"p": "octobre à avril",
+"li": "Inscrit pour « agrumes stockés », pas pour l’arbre",
+"st2": "À vérifier",
+"id": "prod-043"
+},
+{
+"ci": "Après récolte",
+"ma": "Fludioxonil",
+"nc": "Scholar",
+"do": "150 mL pour 100–200 L",
+"p": "octobre à avril",
+"li": "",
+"st2": "Homologué",
+"id": "prod-044"
+},
+{
+"ci": "Tenue des fruits",
+"ma": "Acide gibbérellique 20 %",
+"nc": "Fitogib, Gib Gro",
+"do": "1 comprimé",
+"p": "avril",
+"li": "Quand 50 à 80 % des pétales sont tombés",
+"st2": "Homologué",
+"id": "prod-045"
+},
+{
+"ci": "Tenue des fruits, clémentine",
+"ma": "Acide gibbérellique 10 %",
+"nc": "Gibb 3, Aminogibb, Protagibb",
+"do": "1 g",
+"p": "avril",
+"li": "Quand 50 à 80 % des pétales sont tombés",
+"st2": "Homologué",
+"id": "prod-046"
+},
+{
+"ci": "Calibre",
+"ma": "Dichlorprop-p",
+"nc": "Clementgros",
+"do": "100 mL",
+"p": "",
+"li": "",
+"st2": "Homologué",
+"id": "prod-047"
+},
+{
+"ci": "Herbes",
+"ma": "Glyphosate",
+"nc": "Round Up, Gallup, Glyfast, Herbolex",
+"do": "2 à 12 L/ha selon produit",
+"p": "",
+"li": "2 traitements au plus (Gallup, Glyfast). Jamais sur le tronc vert des jeunes plants",
+"st2": "Homologué",
+"id": "prod-048"
+},
+{
+"ci": "Escargots",
+"ma": "Métaldéhyde",
+"nc": "Limastop, Escargoche, Aldem, Metax",
+"do": "5 à 7 kg/ha",
+"p": "octobre à avril",
+"li": "Dangereux pour les chiens",
+"st2": "Homologué",
+"id": "prod-049"
+},
+{
+"ci": "Cératite",
+"ma": "Lambda-cyhalothrine 100 g/L",
+"nc": "Sial ME (I.43-25), Alleya ME",
+"do": "Alleya : 20–25 mL",
+"p": "août à novembre",
+"li": "Usage exact du Sial : au dos du flacon",
+"st2": "À vérifier",
+"id": "prod-050"
+}
+],
+"cal": 1
+},
+"vos": {
+"id": "vos",
+"title": "Vos produits, vérifiés un par un",
+"intro": "Ce que vous citez dans vos notes et votre Excel, comparé à la liste officielle.",
+"cols": [
+[
+"pr",
+"Produit"
+],
+[
+"ma",
+"Matière active"
+],
+[
+"us",
+"Votre usage"
+],
+[
+"av",
+"Constat"
+],
+[
+"st2",
+"Situation"
+]
+],
+"rows": [
+{
+"pr": "Mancozèbe",
+"ma": "Mancozèbe",
+"us": "Anthracnose, taches noires",
+"av": "Son importation est réservée aux campagnes de l’État (liste officielle, mai 2024). Fongicide de contact, comme le cuivre qui le remplace",
+"st2": "Restreint",
+"id": "vos-001"
+},
+{
+"pr": "Prisma",
+"ma": "Imidaclopride 200 g/L",
+"us": "Pucerons, mars",
+"av": "Son importation est réservée aux campagnes de l’État (liste officielle, mai 2024). Remplacé par Mospilan",
+"st2": "Restreint",
+"id": "vos-002"
+},
+{
+"pr": "Applaud",
+"ma": "Buprofézine",
+"us": "Cochenilles, anthracnose",
+"av": "Ce n’est pas du pyriproxyfène comme noté, et c’est un insecticide, sans effet sur l’anthracnose. Non trouvé sur agrumes dans la liste 2022 telle que je l’ai lue",
+"st2": "À vérifier",
+"id": "vos-003"
+},
+{
+"pr": "BRAI, Proximo",
+"ma": "Pyriproxyfène",
+"us": "Cochenilles, 50 mL",
+"av": "Dose conforme. Inscrits pour la cochenille australienne",
+"st2": "Homologué",
+"id": "vos-004"
+},
+{
+"pr": "Methyl-T",
+"ma": "Thiophanate-méthyl",
+"us": "Avant ou après floraison",
+"av": "Inscrit pour agrumes stockés seulement",
+"st2": "À vérifier",
+"id": "vos-005"
+},
+{
+"pr": "Pelt 500",
+"ma": "À lire sur l’étiquette",
+"us": "Avril, mai, juillet",
+"av": "Non trouvé sur agrumes dans la liste 2022 telle que je l’ai lue",
+"st2": "À vérifier",
+"id": "vos-006"
+},
+{
+"pr": "Lotus, Aliette",
+"ma": "Foséthyl-aluminium",
+"us": "Mars",
+"av": "Homologué contre la gommose",
+"st2": "Homologué",
+"id": "vos-007"
+},
+{
+"pr": "Mospilan",
+"ma": "Acétamipride",
+"us": "Avril, mai",
+"av": "Homologué, pucerons et mineuse",
+"st2": "Homologué",
+"id": "vos-008"
+},
+{
+"pr": "Acetin",
+"ma": "Acétamipride (selon vous)",
+"us": "Juillet",
+"av": "Non trouvé sur agrumes dans la liste 2022 telle que je l’ai lue",
+"st2": "À vérifier",
+"id": "vos-009"
+},
+{
+"pr": "Calypso",
+"ma": "Thiaclopride",
+"us": "Aucun mois",
+"av": "Inscrit sur d’autres cultures, pas sur agrumes",
+"st2": "À vérifier",
+"id": "vos-010"
+},
+{
+"pr": "Bolido",
+"ma": "Spirodiclofène",
+"us": "Aucun mois",
+"av": "Homologué, 40 mL/100 L, acariens",
+"st2": "Homologué",
+"id": "vos-011"
+},
+{
+"pr": "Closer, Movento",
+"ma": "Sulfoxaflor, spirotétramate",
+"us": "Cochenilles, juillet",
+"av": "Homologués. Closer écarté pour son prix",
+"st2": "Homologué",
+"id": "vos-012"
+},
+{
+"pr": "Promectin",
+"ma": "Sans doute abamectine",
+"us": "Juin à septembre",
+"av": "Non trouvé sur agrumes dans la liste 2022 telle que je l’ai lue",
+"st2": "À vérifier",
+"id": "vos-013"
+},
+{
+"pr": "Karaté Zéon",
+"ma": "Lambda-cyhalothrine",
+"us": "Avril",
+"av": "Marque non trouvée ; même matière sous Kaiso ou Kempo",
+"st2": "À vérifier",
+"id": "vos-014"
+},
+{
+"pr": "Soufre mouillable",
+"ma": "Soufre",
+"us": "Acariens, juin",
+"av": "Non trouvé sur agrumes dans la liste 2022 telle que je l’ai lue",
+"st2": "À vérifier",
+"id": "vos-015"
+},
+{
+"pr": "Ziram, Polyram",
+"ma": "Ziram, métirame",
+"us": "Septembre, juillet",
+"av": "Non trouvé sur agrumes dans la liste 2022 telle que je l’ai lue",
+"st2": "À vérifier",
+"id": "vos-016"
+},
+{
+"pr": "Biomat 40 EC",
+"ma": "À lire sur l’étiquette",
+"us": "Septembre",
+"av": "Non trouvé sur agrumes dans la liste 2022 telle que je l’ai lue",
+"st2": "À vérifier",
+"id": "vos-017"
+},
+{
+"pr": "Straphos",
+"ma": "À lire sur l’étiquette",
+"us": "Hiver",
+"av": "Non trouvé",
+"st2": "À vérifier",
+"id": "vos-018"
+},
+{
+"pr": "Héliocuivre",
+"ma": "Hydroxyde de cuivre, 400 g/L",
+"us": "Hiver, sans huile",
+"av": "Contient des dérivés de pin et non une huile blanche : cela va dans le sens de votre consigne. Inscription sur agrumes en Tunisie à vérifier",
+"st2": "À vérifier",
+"id": "vos-019"
+},
+{
+"pr": "Sial ME",
+"ma": "Lambda-cyhalothrine 100 g/L",
+"us": "Cératite",
+"av": "Homologation I.43-25, lue sur votre photo. Usages, dose et délai avant récolte : au dos du flacon. Produit tunisien de même composition (Alleya ME) : 20 à 25 mL pour 100 L sur agrumes, cératite",
+"st2": "À vérifier",
+"id": "vos-020"
+},
+{
+"pr": "Comprimés GIAF",
+"ma": "Acide gibbérellique, concentration à demander",
+"us": "Clémentiniers, à 50–80 % de chute des pétales",
+"av": "Il ne manque que la concentration du comprimé",
+"st2": "À vérifier",
+"id": "vos-021"
+},
+{
+"pr": "Sinstar",
+"ma": "Azoxystrobine 250 g/L",
+"us": "Taches noires",
+"av": "Systémique. Aucune inscription sur agrumes trouvée dans les listes consultées : demander au revendeur ou au CRDA",
+"st2": "À vérifier",
+"id": "vos-022"
+},
+{
+"pr": "Black Panther",
+"ma": "Azoxystrobine 200 g/L + difénoconazole 125 g/L",
+"us": "Anthracnose, curatif",
+"av": "Systémique. Aucune inscription sur agrumes trouvée dans les listes consultées : demander au revendeur ou au CRDA. Inscrit sur vigne",
+"st2": "À vérifier",
+"id": "vos-023"
+},
+{
+"pr": "Zatest",
+"ma": "Mancozèbe 80 %",
+"us": "Taches noires",
+"av": "Son importation est réservée aux campagnes de l’État (liste officielle, mai 2024). De contact, non systémique",
+"st2": "Restreint",
+"id": "vos-024"
+},
+{
+"pr": "Pyrical",
+"ma": "Chlorpyriphos 480 g/L",
+"us": "Cochenilles ou taches noires",
+"av": "C’est un insecticide, sans effet sur les taches noires. Son importation est réservée aux campagnes de l’État (liste officielle, mai 2024)",
+"st2": "Restreint",
+"id": "vos-025"
+}
+]
+},
+"mel": {
+"id": "mel",
+"title": "Tous les couples, un par un",
+"intro": "Changer un verdict ici met à jour la grille.",
+"cols": [
+[
+"a",
+"Produit"
+],
+[
+"b",
+"Avec"
+],
+[
+"x",
+"Verdict"
+],
+[
+"w",
+"Raison"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"a": "Cuivre",
+"b": "Soufre",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-001"
+},
+{
+"a": "Cuivre",
+"b": "Huile blanche",
+"x": "Prudence",
+"w": "Cuivre classique : oui, 500 g + 1 L en hiver, 200 g + 400 mL fin juin. Héliocuivre : jamais",
+"src": "Vos notes + Votre réponse du 30/12",
+"id": "mel-002"
+},
+{
+"a": "Cuivre",
+"b": "Calcium",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-003"
+},
+{
+"a": "Cuivre",
+"b": "Acides aminés",
+"x": "Non",
+"w": "Le cuivre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-004"
+},
+{
+"a": "Cuivre",
+"b": "20-20-20",
+"x": "Non",
+"w": "Le cuivre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-005"
+},
+{
+"a": "Cuivre",
+"b": "Zn, Mn, B",
+"x": "Non",
+"w": "Le cuivre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-006"
+},
+{
+"a": "Cuivre",
+"b": "Magnésium",
+"x": "Non",
+"w": "Le cuivre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-007"
+},
+{
+"a": "Cuivre",
+"b": "Fongicides",
+"x": "Non",
+"w": "« Cuivre seul », malgré l’option cuivre + mancozèbe d’hiver. Avec le foséthyl-aluminium, risque de brûlure",
+"src": "Vos notes PDF + Connaissance générale, à valider",
+"id": "mel-008"
+},
+{
+"a": "Cuivre",
+"b": "Insecticides",
+"x": "Prudence",
+"w": "« Cuivre seul », mais vos notes prévoient cuivre + huile + BRAI en hiver : à trancher",
+"src": "Vos notes PDF",
+"id": "mel-009"
+},
+{
+"a": "Cuivre",
+"b": "Abamectine",
+"x": "Non",
+"w": "Le cuivre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-010"
+},
+{
+"a": "Cuivre",
+"b": "Acide gibbérellique",
+"x": "Non",
+"w": "Le cuivre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-011"
+},
+{
+"a": "Cuivre",
+"b": "Acide citrique",
+"x": "Non",
+"w": "Une eau acide libère trop de cuivre et brûle le feuillage",
+"src": "Connaissance générale, à valider",
+"id": "mel-012"
+},
+{
+"a": "Soufre",
+"b": "Huile blanche",
+"x": "Non",
+"w": "Brûlures sur fruits. Laisser au moins 3 semaines entre les deux",
+"src": "Université de Floride",
+"id": "mel-013"
+},
+{
+"a": "Soufre",
+"b": "Calcium",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-014"
+},
+{
+"a": "Soufre",
+"b": "Acides aminés",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-015"
+},
+{
+"a": "Soufre",
+"b": "20-20-20",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-016"
+},
+{
+"a": "Soufre",
+"b": "Zn, Mn, B",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-017"
+},
+{
+"a": "Soufre",
+"b": "Magnésium",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-018"
+},
+{
+"a": "Soufre",
+"b": "Fongicides",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-019"
+},
+{
+"a": "Soufre",
+"b": "Insecticides",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-020"
+},
+{
+"a": "Soufre",
+"b": "Abamectine",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-021"
+},
+{
+"a": "Soufre",
+"b": "Acide gibbérellique",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-022"
+},
+{
+"a": "Soufre",
+"b": "Acide citrique",
+"x": "Non",
+"w": "Le soufre s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-023"
+},
+{
+"a": "Huile blanche",
+"b": "Calcium",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-024"
+},
+{
+"a": "Huile blanche",
+"b": "Acides aminés",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-025"
+},
+{
+"a": "Huile blanche",
+"b": "20-20-20",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-026"
+},
+{
+"a": "Huile blanche",
+"b": "Zn, Mn, B",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-027"
+},
+{
+"a": "Huile blanche",
+"b": "Magnésium",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-028"
+},
+{
+"a": "Huile blanche",
+"b": "Fongicides",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-029"
+},
+{
+"a": "Huile blanche",
+"b": "Insecticides",
+"x": "Oui",
+"w": "Applaud ou Proximo + huile",
+"src": "Vos notes PDF",
+"id": "mel-030"
+},
+{
+"a": "Huile blanche",
+"b": "Abamectine",
+"x": "Oui",
+"w": "40 mL + 400 mL d’huile contre la mineuse",
+"src": "Liste officielle déc. 2022",
+"id": "mel-031"
+},
+{
+"a": "Huile blanche",
+"b": "Acide gibbérellique",
+"x": "Non",
+"w": "Risque de chute de feuilles : laisser deux semaines entre les deux",
+"src": "Université de Californie",
+"id": "mel-032"
+},
+{
+"a": "Huile blanche",
+"b": "Acide citrique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-033"
+},
+{
+"a": "Calcium",
+"b": "Acides aminés",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-034"
+},
+{
+"a": "Calcium",
+"b": "20-20-20",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-035"
+},
+{
+"a": "Calcium",
+"b": "Zn, Mn, B",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-036"
+},
+{
+"a": "Calcium",
+"b": "Magnésium",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-037"
+},
+{
+"a": "Calcium",
+"b": "Fongicides",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-038"
+},
+{
+"a": "Calcium",
+"b": "Insecticides",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-039"
+},
+{
+"a": "Calcium",
+"b": "Abamectine",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-040"
+},
+{
+"a": "Calcium",
+"b": "Acide gibbérellique",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-041"
+},
+{
+"a": "Calcium",
+"b": "Acide citrique",
+"x": "Non",
+"w": "Le calcium s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-042"
+},
+{
+"a": "Acides aminés",
+"b": "20-20-20",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-043"
+},
+{
+"a": "Acides aminés",
+"b": "Zn, Mn, B",
+"x": "Oui",
+"w": "Zn et Mn avec acides aminés en avril",
+"src": "Vos notes PDF",
+"id": "mel-044"
+},
+{
+"a": "Acides aminés",
+"b": "Magnésium",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-045"
+},
+{
+"a": "Acides aminés",
+"b": "Fongicides",
+"x": "Non",
+"w": "Y compris méthyl-thiophanate et ziram",
+"src": "Vos notes PDF",
+"id": "mel-046"
+},
+{
+"a": "Acides aminés",
+"b": "Insecticides",
+"x": "Oui",
+"w": "Avec le traitement pucerons de mars",
+"src": "Votre Excel 2027",
+"id": "mel-047"
+},
+{
+"a": "Acides aminés",
+"b": "Abamectine",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-048"
+},
+{
+"a": "Acides aminés",
+"b": "Acide gibbérellique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-049"
+},
+{
+"a": "Acides aminés",
+"b": "Acide citrique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-050"
+},
+{
+"a": "20-20-20",
+"b": "Zn, Mn, B",
+"x": "Prudence",
+"w": "Le phosphore peut précipiter zinc et manganèse : faire un essai en bocal",
+"src": "Connaissance générale, à valider",
+"id": "mel-051"
+},
+{
+"a": "20-20-20",
+"b": "Magnésium",
+"x": "Non",
+"w": "Pas de magnésium avec le 20-20-20",
+"src": "Vos notes PDF",
+"id": "mel-052"
+},
+{
+"a": "20-20-20",
+"b": "Fongicides",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-053"
+},
+{
+"a": "20-20-20",
+"b": "Insecticides",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-054"
+},
+{
+"a": "20-20-20",
+"b": "Abamectine",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-055"
+},
+{
+"a": "20-20-20",
+"b": "Acide gibbérellique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-056"
+},
+{
+"a": "20-20-20",
+"b": "Acide citrique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-057"
+},
+{
+"a": "Zn, Mn, B",
+"b": "Magnésium",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-058"
+},
+{
+"a": "Zn, Mn, B",
+"b": "Fongicides",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-059"
+},
+{
+"a": "Zn, Mn, B",
+"b": "Insecticides",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-060"
+},
+{
+"a": "Zn, Mn, B",
+"b": "Abamectine",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-061"
+},
+{
+"a": "Zn, Mn, B",
+"b": "Acide gibbérellique",
+"x": "Oui",
+"w": "Zinc et manganèse compatibles avec l’acide gibbérellique ; rien trouvé pour le bore",
+"src": "Université de Californie",
+"id": "mel-062"
+},
+{
+"a": "Zn, Mn, B",
+"b": "Acide citrique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-063"
+},
+{
+"a": "Magnésium",
+"b": "Fongicides",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-064"
+},
+{
+"a": "Magnésium",
+"b": "Insecticides",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-065"
+},
+{
+"a": "Magnésium",
+"b": "Abamectine",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-066"
+},
+{
+"a": "Magnésium",
+"b": "Acide gibbérellique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-067"
+},
+{
+"a": "Magnésium",
+"b": "Acide citrique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-068"
+},
+{
+"a": "Fongicides",
+"b": "Insecticides",
+"x": "Non",
+"w": "Pas de pesticide avec des fongicides",
+"src": "Vos notes PDF",
+"id": "mel-069"
+},
+{
+"a": "Fongicides",
+"b": "Abamectine",
+"x": "Non",
+"w": "Pas de pesticide avec des fongicides",
+"src": "Vos notes PDF",
+"id": "mel-070"
+},
+{
+"a": "Fongicides",
+"b": "Acide gibbérellique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-071"
+},
+{
+"a": "Fongicides",
+"b": "Acide citrique",
+"x": "Prudence",
+"w": "Oui pour la plupart, jamais avec du cuivre ni du foséthyl-aluminium",
+"src": "Vos notes PDF + Connaissance générale, à valider",
+"id": "mel-072"
+},
+{
+"a": "Insecticides",
+"b": "Abamectine",
+"x": "Oui",
+"w": "Pesticide + abamectine : oui",
+"src": "Vos notes PDF",
+"id": "mel-073"
+},
+{
+"a": "Insecticides",
+"b": "Acide gibbérellique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-074"
+},
+{
+"a": "Insecticides",
+"b": "Acide citrique",
+"x": "Oui",
+"w": "300 g pour 200 L, pour baisser le pH",
+"src": "Vos notes PDF",
+"id": "mel-075"
+},
+{
+"a": "Abamectine",
+"b": "Acide gibbérellique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-076"
+},
+{
+"a": "Abamectine",
+"b": "Acide citrique",
+"x": "Oui",
+"w": "300 g pour 200 L, pour baisser le pH",
+"src": "Vos notes PDF",
+"id": "mel-077"
+},
+{
+"a": "Acide gibbérellique",
+"b": "Acide citrique",
+"x": "À vérifier",
+"w": "Rien dans vos notes : lire les étiquettes",
+"src": "",
+"id": "mel-078"
+},
+{
+"a": "Héliocuivre",
+"b": "Cuivre",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-079"
+},
+{
+"a": "Héliocuivre",
+"b": "Soufre",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-080"
+},
+{
+"a": "Héliocuivre",
+"b": "Huile blanche",
+"x": "Non",
+"w": "S’applique sans huile ; l’huile se passe seule, un autre jour",
+"src": "Votre réponse du 30/12",
+"id": "mel-081"
+},
+{
+"a": "Héliocuivre",
+"b": "Calcium",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-082"
+},
+{
+"a": "Héliocuivre",
+"b": "Acides aminés",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-083"
+},
+{
+"a": "Héliocuivre",
+"b": "20-20-20",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-084"
+},
+{
+"a": "Héliocuivre",
+"b": "Zn, Mn, B",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-085"
+},
+{
+"a": "Héliocuivre",
+"b": "Magnésium",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-086"
+},
+{
+"a": "Héliocuivre",
+"b": "Fongicides",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-087"
+},
+{
+"a": "Héliocuivre",
+"b": "Insecticides",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-088"
+},
+{
+"a": "Héliocuivre",
+"b": "Abamectine",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-089"
+},
+{
+"a": "Héliocuivre",
+"b": "Acide gibbérellique",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-090"
+},
+{
+"a": "Héliocuivre",
+"b": "Acide citrique",
+"x": "Non",
+"w": "Comme tout cuivre, il s’utilise seul",
+"src": "Vos notes PDF",
+"id": "mel-091"
+}
+],
+"items": [
+"Cuivre",
+"Héliocuivre",
+"Soufre",
+"Huile blanche",
+"Calcium",
+"Acides aminés",
+"20-20-20",
+"Zn, Mn, B",
+"Magnésium",
+"Fongicides",
+"Insecticides",
+"Abamectine",
+"Acide gibbérellique",
+"Acide citrique"
+]
+},
+"regles": {
+"id": "regles",
+"title": "Règles générales de préparation",
+"intro": "",
+"cols": [
+[
+"r",
+"Règle"
+],
+[
+"src",
+"Source"
+]
+],
+"rows": [
+{
+"r": "Ajouter 300 g d’acide citrique pour 200 L d’eau afin de baisser le pH, sauf avec le cuivre",
+"src": "Vos notes PDF",
+"id": "regles-001"
+},
+{
+"r": "Éviter les acides aminés quand les arbres manquent de potassium",
+"src": "Vos notes PDF",
+"id": "regles-002"
+},
+{
+"r": "Tester tout nouveau mélange dans un bocal : s’il forme un dépôt, des flocons ou chauffe, ne pas l’utiliser",
+"src": "Connaissance générale, à valider",
+"id": "regles-003"
+},
+{
+"r": "Pas d’huile au-dessus de 34 °C, ni sur des arbres assoiffés",
+"src": "Université de Floride + Connaissance générale, à valider",
+"id": "regles-004"
+},
+{
+"r": "Aucun insecticide sur fleurs ouvertes : abeilles",
+"src": "Connaissance générale, à valider",
+"id": "regles-005"
+},
+{
+"r": "L’étiquette du produit l’emporte toujours sur ce tableau",
+"src": "Connaissance générale, à valider",
+"id": "regles-006"
+}
+]
+},
+"q": {
+"id": "q",
+"title": "Points à trancher",
+"intro": "Les points ouverts sont en haut. « Suite donnée » dit ce que j’ai fait de votre réponse.",
+"cols": [
+[
+"t",
+"Sujet"
+],
+[
+"c",
+"Ce que j’ai trouvé"
+],
+[
+"q",
+"Question"
+],
+[
+"rep",
+"Votre réponse"
+],
+[
+"su",
+"Suite donnée"
+]
+],
+"rows": [
+{
+"t": "30 T ou 40 T, dès janvier",
+"c": "Le titre de l’Excel dit « on reste sur 30 T », mais le tableau de suivi 2027 est relié aux colonnes 40 T. En janvier : 103 kg d’ammonitre au lieu de 175 kg. J’ai pris le programme 30 T.",
+"q": "Confirmez-vous 30 T ?",
+"rep": "",
+"id": "q-001",
+"su": "Programme 30 T partout. Pour janvier : 175 kg d’ammonitre et 55 kg de potasse.",
+"st": "Tranché"
+},
+{
+"t": "Azote des 330 clémentiniers",
+"c": "418 g d’ammonitre apportent 138 g d’azote, et les 292 g de DAP en ajoutent 53. Total : 190 g par arbre, pour un maximum de 140 g en première année dans vos notes.",
+"q": "Réduire l’ammonitre d’environ 160 g par arbre pour rester sous 140 g ?",
+"rep": "",
+"id": "q-002",
+"su": "Deux programmes créés dans Fertilisation au sol. A : 418 g d’ammonitre, phosphore par acide. B : 263 g d’ammonitre + 292 g de DAP. Chacun plafonné sous 140 g d’azote.",
+"st": "Tranché"
+},
+{
+"t": "Mancozèbe et Prisma",
+"c": "Tous deux réservés aux campagnes nationales depuis juillet 2023, d’après la liste officielle de mai 2024.",
+"q": "Avez-vous un accord du CRDA, ou les remplace-t-on ?",
+"rep": "",
+"id": "q-003",
+"su": "Closer retiré, Mospilan suffit à la place de Prisma. Pour le systémique : Sinstar et Black Panther, que vous aviez déjà notés, le sont. Le mancozèbe, lui, était un produit de contact comme le cuivre. Programme : cuivre en préventif, Sinstar après la chute des pétales puis en juin-juillet. À confirmer avec le revendeur : usage autorisé sur agrumes et dose.",
+"st": "Tranché"
+},
+{
+"t": "Soufre puis huile en juin",
+"c": "Soufre fin mai ou début juin, puis huile à la mi-juin : l’écart peut être inférieur aux 3 semaines conseillées.",
+"q": "Décaler l’huile à fin juin, ou remplacer le soufre par un autre acaricide ?",
+"rep": "",
+"id": "q-004",
+"su": "Huile de cochenilles décalée à fin juin ou début juillet. J’ai aussi avancé celle de mai à début mai, car la même règle vaut avant le soufre.",
+"st": "Tranché"
+},
+{
+"t": "Huile du traitement d’hiver",
+"c": "L’Excel prévoit 5,5 kg de cuivre et 22 L d’huile. À 500 g/100 L, cela fait 1 100 L de bouillie, donc 2 L d’huile pour 100 L au lieu de 1 à 1,5 L.",
+"q": "11 L d’huile au lieu de 22 L ?",
+"rep": "",
+"id": "q-005",
+"su": "11 L retenus. Deux lignes ajoutées en janvier : Héliocuivre seul, puis huile seule un autre jour. La grille des mélanges a sa colonne Héliocuivre.",
+"st": "Tranché"
+},
+{
+"t": "Composition du verger 2",
+"c": "Vous parlez d’un verger tout neuf, mais l’Excel y compte aussi 100 agrumes gros ou moyens et 130 oliviers.",
+"q": "Ces arbres sont-ils bien sur place ?",
+"rep": "",
+"id": "q-006",
+"su": "Fiche du verger 2 corrigée. Les 100 adultes suivent le calendrier du verger 1 pour le foliaire et les traitements. Leurs engrais étaient déjà équivalents par arbre.",
+"st": "Tranché"
+},
+{
+"t": "Cératite",
+"c": "Aucune mention dans vos fichiers, alors que clémentines et thomson y sont exposées dès la fin de l’été.",
+"q": "Comment la gérez-vous aujourd’hui ?",
+"rep": "",
+"id": "q-007",
+"su": "Votre pratique est notée : fin septembre à octobre. Les pièges restent proposés en complément.",
+"st": "Tranché"
+},
+{
+"t": "Jeunes arbres oubliés",
+"c": "38 sekasli et 22 cédratiers ou volka du verger 1 ne figurent dans aucun calcul d’engrais.",
+"q": "Quelle dose leur donner : jeunes A ou jeunes B ?",
+"rep": "",
+"id": "q-008",
+"su": "Dose des clémentiniers en granulés de février à avril, puis goutte à goutte commun.",
+"st": "Tranché"
+},
+{
+"t": "Nombre total d’arbres",
+"c": "Votre note annonce 819. En corrigeant les sommes, je trouve 432 adultes et 410 jeunes, soit 842.",
+"q": "Pouvez-vous confirmer sekasli jeunes (28 ou 38) ?",
+"rep": "",
+"id": "q-009",
+"su": "38 retenus : 18 de 2 ans et 20 de 1 an.",
+"st": "Tranché"
+},
+{
+"t": "Acide gibbérellique",
+"c": "Vos notes : 2,5 comprimés pour 100 L. Produits homologués à 20 % : 1 comprimé pour 100 L.",
+"q": "Quel produit utilisez-vous, et sur quelles variétés ?",
+"rep": "",
+"id": "q-010",
+"su": "Quand 50 à 80 % des pétales sont tombés : corrigé partout. Il ne manque que la concentration des comprimés, à demander à la GIAF avant avril.",
+"st": ""
+},
+{
+"t": "Zinc et manganèse au sol",
+"c": "75 kg de chaque prévus, dont 50 kg en août, contre 25 kg dans la ligne « quantité recommandée ».",
+"q": "Le 50 d’août est-il une erreur pour 5 ?",
+"rep": "",
+"id": "q-011",
+"su": "Sulfates de zinc et de manganèse retirés du sol. Le zinc et le manganèse passent en foliaire, en avril et juin.",
+"st": "Tranché"
+},
+{
+"t": "Fer",
+"c": "Votre calcul par taille donne 17,7 kg, l’Excel recommande 12 kg.",
+"q": "Quelle quantité, et en une ou deux fois ?",
+"rep": "",
+"id": "q-012",
+"su": "17,8 kg en deux fois : 60 % fin février à début mars, 40 % début mai.",
+"st": "Tranché"
+},
+{
+"t": "Calcium foliaire",
+"c": "Quatre dates possibles : fin février, chute des pétales, juin et août.",
+"q": "Lesquelles gardez-vous ?",
+"rep": "",
+"id": "q-013",
+"su": "Juin retenu comme passage principal, 3 L. Mai reste facultatif. Février et août supprimés.",
+"st": "Tranché"
+},
+{
+"t": "Mention « TH »",
+"c": "Les commentaires de l’onglet 2026 donnent des quantités « TH ». Je les lis comme « théorique ».",
+"q": "Est-ce bien cela ?",
+"rep": "",
+"id": "q-014",
+"su": "Ces mentions sont dans votre Excel, onglet « prg TT 2026 », en commentaire des cellules D4 à J15 (exemple : « TH : 9Kg »). Sans effet sur 2027 : vous pouvez l’ignorer.",
+"st": "Tranché"
+},
+{
+"t": "Oliviers : même dose ou même calendrier ?",
+"c": "Vous voulez les traiter comme les clémentiniers. Mais votre note donne 50 g d’azote par olivier la première année, contre 140 g au plus pour un clémentinier.",
+"q": "Je garde les doses de votre note et le même suivi. D’accord ?",
+"rep": "",
+"su": "Doses de votre note conservées : 50 g d’azote par olivier.",
+"id": "q-015",
+"st": "Tranché"
+},
+{
+"t": "Programme A ou B",
+"c": "Pour nourrir les 330 jeunes clémentiniers, deux listes d’achat donnent le même résultat. A : 138 kg d’ammonitre + 72 kg d’acide phosphorique. B : 87 kg d’ammonitre + 96 kg de DAP.",
+"q": "Laquelle suivre ?",
+"rep": "",
+"su": "B retenu pour 2027 : DAP déposé autour des arbres. Pour les années suivantes : mélange DAP et acide phosphorique, noté dans Fertilisation au sol.",
+"id": "q-016",
+"st": "Tranché"
+},
+{
+"t": "Sial ME",
+"c": "Produit introuvable dans mes sources.",
+"q": "Quelle matière active et quel délai avant récolte sur l’étiquette ?",
+"rep": "",
+"su": "Produit identifié grâce à votre photo. Le calendrier dit maintenant « insecticide homologué au choix ».",
+"id": "q-017",
+"st": "Tranché"
+},
+{
+"t": "Magnésium et calcium au sol",
+"c": "L’Excel prévoit 12,5 kg de sulfate de magnésium en juin et 20 kg de calcium en juillet.",
+"q": "Les gardez-vous, ou passez-vous aussi en foliaire ?",
+"rep": "",
+"su": "Retirés du calendrier.",
+"id": "q-018",
+"st": "Tranché"
+},
+{
+"t": "Azote de l’eau, verger 1",
+"c": "De mai à août, même au minimum de 20 m³ par jour, le puits apporte l’équivalent de 200 kg d’ammonitre. Le programme en prévoit 227 sur la même période.",
+"q": "Diviser par deux l’ammonitre de mai à août, si une nouvelle mesure confirme les nitrates ?",
+"rep": "",
+"su": "En attente de votre vérification. RIEN N’EST RÉDUIT. Le détail et le calcul sont dans le Pense-bête.",
+"id": "q-019"
+}
+],
+"ques": 1
+},
+"rec": {
+"id": "rec",
+"title": "Périodes de cueillette",
+"intro": "46 variétés de votre Excel, lues dans les couleurs du tableau. Servira de base au suivi des ventes.",
+"cols": [
+[
+"g",
+"Groupe"
+],
+[
+"v2",
+"Variété"
+],
+[
+"p",
+"Cueillette"
+],
+[
+"o",
+"Origine"
+]
+],
+"rows": [
+{
+"g": "Oranges sanguines",
+"v2": "Chemi",
+"p": "février à mars",
+"o": "Bechi: province Castellon-espagne",
+"id": "rec-001"
+},
+{
+"g": "Oranges sanguines",
+"v2": "Double fine amiliorée",
+"p": "mars",
+"o": "Balthazar Ferrer: Sagunto Valencia Espagne",
+"id": "rec-002"
+},
+{
+"g": "Oranges sanguines",
+"v2": "Maltaise Ballerin",
+"p": "début février",
+"o": "Tunisie",
+"id": "rec-003"
+},
+{
+"g": "Oranges sanguines",
+"v2": "Maltaise demi-sanguine",
+"p": "fin février à mi-mars",
+"o": "Tunisie",
+"id": "rec-004"
+},
+{
+"g": "Oranges sanguines",
+"v2": "Sakasli",
+"p": "fin janvier à début mars",
+"o": "",
+"id": "rec-005"
+},
+{
+"g": "Oranges sanguines",
+"v2": "Moro",
+"p": "mars",
+"o": "sicile-Italie",
+"id": "rec-006"
+},
+{
+"g": "Oranges sanguines",
+"v2": "Tarocco",
+"p": "mars",
+"o": "sicile-Italie",
+"id": "rec-007"
+},
+{
+"g": "Oranges Blondes",
+"v2": "Meski ansli",
+"p": "février",
+"o": "",
+"id": "rec-008"
+},
+{
+"g": "Oranges Blondes",
+"v2": "Maltaise Blonde",
+"p": "janvier",
+"o": "Tunisie",
+"id": "rec-009"
+},
+{
+"g": "Oranges Blondes",
+"v2": "Maltaise Douce",
+"p": "début janvier à début février",
+"o": "Tunisie",
+"id": "rec-010"
+},
+{
+"g": "Oranges Blondes",
+"v2": "Meski Arbi",
+"p": "janvier à mi-mars",
+"o": "Tunisie",
+"id": "rec-011"
+},
+{
+"g": "Oranges Blondes",
+"v2": "Valencia Late",
+"p": "avril à mai",
+"o": "Espagne",
+"id": "rec-012"
+},
+{
+"g": "Oranges Blondes",
+"v2": "Meski Sifi",
+"p": "mars",
+"o": "",
+"id": "rec-013"
+},
+{
+"g": "Oranges Navel",
+"v2": "New Hall",
+"p": "fin novembre à début décembre",
+"o": "californie-usa",
+"id": "rec-014"
+},
+{
+"g": "Oranges Navel",
+"v2": "Lanelate",
+"p": "fin mars à avril",
+"o": "Australie",
+"id": "rec-015"
+},
+{
+"g": "Oranges Navel",
+"v2": "Navel Late",
+"p": "fin mars à avril",
+"o": "Espagne",
+"id": "rec-016"
+},
+{
+"g": "Oranges Navel",
+"v2": "Navelina",
+"p": "fin novembre à décembre",
+"o": "californie-usa",
+"id": "rec-017"
+},
+{
+"g": "Oranges Navel",
+"v2": "Thomson Navel",
+"p": "fin décembre à début janvier",
+"o": "californie-usa",
+"id": "rec-018"
+},
+{
+"g": "Oranges Navel",
+"v2": "Washington Navel",
+"p": "début janvier à mars",
+"o": "",
+"id": "rec-019"
+},
+{
+"g": "Clémentines",
+"v2": "Cassar",
+"p": "novembre à début décembre",
+"o": "Tunisie (soukra)",
+"id": "rec-020"
+},
+{
+"g": "Clémentines",
+"v2": "caffin",
+"p": "début novembre",
+"o": "Maroc",
+"id": "rec-021"
+},
+{
+"g": "Clémentines",
+"v2": "Hernandina",
+"p": "fin décembre à janvier",
+"o": "Espagne",
+"id": "rec-022"
+},
+{
+"g": "Clémentines",
+"v2": "Marisol",
+"p": "octobre",
+"o": "Bechi:province Castellon-Espagne",
+"id": "rec-023"
+},
+{
+"g": "Clémentines",
+"v2": "Nour(MA3)",
+"p": "",
+"o": "Maroc",
+"id": "rec-024"
+},
+{
+"g": "Clémentines",
+"v2": "Nules",
+"p": "fin novembre à décembre",
+"o": "province Castellon-Espagne",
+"id": "rec-025"
+},
+{
+"g": "Mandarines",
+"v2": "Encore",
+"p": "mars",
+"o": "H.B Frost:université de californie-usa",
+"id": "rec-026"
+},
+{
+"g": "Mandarines",
+"v2": "Fortune",
+"p": "fin février à mars",
+"o": "J.  Furr:université de californie-usa",
+"id": "rec-027"
+},
+{
+"g": "Mandarines",
+"v2": "Mandarinier commun",
+"p": "février à mars",
+"o": "Espagne",
+"id": "rec-028"
+},
+{
+"g": "Mandarines",
+"v2": "Minneola",
+"p": "fin janvier à début février",
+"o": "floride-usa",
+"id": "rec-029"
+},
+{
+"g": "Mandarines",
+"v2": "Nova",
+"p": "fin décembre à janvier",
+"o": "F.C Gardner et J.Bellows:floride-usa",
+"id": "rec-030"
+},
+{
+"g": "Mandarines",
+"v2": "Ortanique",
+"p": "fin mars à avril",
+"o": "C.P Jackson:Jamaique",
+"id": "rec-031"
+},
+{
+"g": "Mandarines",
+"v2": "Tangerine",
+"p": "janvier à février",
+"o": "",
+"id": "rec-032"
+},
+{
+"g": "Mandarines",
+"v2": "Wilking",
+"p": "janvier à mars",
+"o": "californie-usa",
+"id": "rec-033"
+},
+{
+"g": "limes",
+"v2": "Lime Douce",
+"p": "janvier à mai",
+"o": "",
+"id": "rec-034"
+},
+{
+"g": "limes",
+"v2": "Lime Palestine",
+"p": "janvier à mai",
+"o": "inde",
+"id": "rec-035"
+},
+{
+"g": "citronniers",
+"v2": "Citron Commun",
+"p": "octobre à avril",
+"o": "Tunisie",
+"id": "rec-036"
+},
+{
+"g": "citronniers",
+"v2": "Eureka",
+"p": "octobre à mai",
+"o": "californie-usa",
+"id": "rec-037"
+},
+{
+"g": "citronniers",
+"v2": "Faminello",
+"p": "janvier à avril",
+"o": "Italie",
+"id": "rec-038"
+},
+{
+"g": "citronniers",
+"v2": "Interdonato",
+"p": "janvier à avril",
+"o": "sicile-Italie",
+"id": "rec-039"
+},
+{
+"g": "citronniers",
+"v2": "Lunari",
+"p": "octobre à mai",
+"o": "sicile-Italie",
+"id": "rec-040"
+},
+{
+"g": "citronniers",
+"v2": "Monachello",
+"p": "janvier à avril",
+"o": "Italie",
+"id": "rec-041"
+},
+{
+"g": "citronniers",
+"v2": "Santa Tereza",
+"p": "janvier à avril",
+"o": "Italie",
+"id": "rec-042"
+},
+{
+"g": "Pomelos",
+"v2": "Marsh Seedless",
+"p": "octobre à février",
+"o": "floride-usa",
+"id": "rec-043"
+},
+{
+"g": "Pomelos",
+"v2": "Ruby",
+"p": "octobre à janvier",
+"o": "floride-usa",
+"id": "rec-044"
+},
+{
+"g": "Pomelos",
+"v2": "Star Ruby",
+"p": "novembre à mai",
+"o": "R.A Henz: Texas-usa",
+"id": "rec-045"
+},
+{
+"g": "cédratiers",
+"v2": "Cédrat",
+"p": "janvier à avril",
+"o": "corse",
+"id": "rec-046"
+}
+],
+"cal": 1
+},
+"h26": {
+"id": "h26",
+"title": "Programme 2025/26 du verger 1",
+"intro": "Kilos d’engrais prévus par mois. « Théorique » reprend les commentaires « TH » des cellules.",
+"cols": [
+[
+"p",
+"Mois"
+],
+[
+"n",
+"N"
+],
+[
+"p2",
+"P"
+],
+[
+"k",
+"K"
+],
+[
+"nt",
+"N théorique"
+],
+[
+"pt",
+"P théorique"
+],
+[
+"kt",
+"K théorique"
+],
+[
+"rq",
+"Précision"
+]
+],
+"rows": [
+{
+"p": "novembre",
+"n": "10",
+"p2": "10",
+"k": "12,5",
+"nt": "9",
+"pt": "8",
+"kt": "",
+"rq": "",
+"id": "h26-001"
+},
+{
+"p": "décembre",
+"n": "10",
+"p2": "0",
+"k": "0",
+"nt": "9",
+"pt": "0",
+"kt": "",
+"rq": "12,5 kg de K prévus, non donnés à cause des pluies",
+"id": "h26-002"
+},
+{
+"p": "janvier",
+"n": "0",
+"p2": "0",
+"k": "0",
+"nt": "35",
+"pt": "8",
+"kt": "26",
+"rq": "",
+"id": "h26-003"
+},
+{
+"p": "février",
+"n": "100",
+"p2": "10",
+"k": "50",
+"nt": "35",
+"pt": "8",
+"kt": "26",
+"rq": "+ 100 kg en granulés pour les jeunes ; 10 kg de P = 7 L",
+"id": "h26-004"
+},
+{
+"p": "mars",
+"n": "50",
+"p2": "15",
+"k": "25",
+"nt": "43",
+"pt": "8",
+"kt": "21",
+"rq": "",
+"id": "h26-005"
+},
+{
+"p": "avril",
+"n": "50",
+"p2": "10",
+"k": "25",
+"nt": "43",
+"pt": "8",
+"kt": "21",
+"rq": "",
+"id": "h26-006"
+},
+{
+"p": "mai",
+"n": "50",
+"p2": "6",
+"k": "50",
+"nt": "35",
+"pt": "5",
+"kt": "43",
+"rq": "",
+"id": "h26-007"
+},
+{
+"p": "juin",
+"n": "50",
+"p2": "6",
+"k": "100",
+"nt": "52",
+"pt": "5",
+"kt": "86",
+"rq": "",
+"id": "h26-008"
+},
+{
+"p": "juillet",
+"n": "50",
+"p2": "6",
+"k": "125",
+"nt": "52",
+"pt": "5",
+"kt": "86",
+"rq": "",
+"id": "h26-009"
+},
+{
+"p": "août",
+"n": "50",
+"p2": "6",
+"k": "125",
+"nt": "52",
+"pt": "5",
+"kt": "86",
+"rq": "",
+"id": "h26-010"
+},
+{
+"p": "septembre",
+"n": "25",
+"p2": "20",
+"k": "100",
+"nt": "26",
+"pt": "8",
+"kt": "86",
+"rq": "",
+"id": "h26-011"
+},
+{
+"p": "octobre",
+"n": "10",
+"p2": "10",
+"k": "25",
+"nt": "9",
+"pt": "8",
+"kt": "26",
+"rq": "",
+"id": "h26-012"
+}
+]
+},
+"ref": {
+"id": "ref",
+"title": "Programmes de référence, kg/ha et par mois",
+"intro": "Les bases que vous aviez comparées dans l’onglet 2026.",
+"cols": [
+[
+"p",
+"Mois"
+],
+[
+"a",
+"N Ismail"
+],
+[
+"b",
+"P Ismail"
+],
+[
+"c",
+"K Ismail"
+],
+[
+"d",
+"Ca Ismail"
+],
+[
+"e",
+"N ChatGPT"
+],
+[
+"f",
+"P ChatGPT"
+],
+[
+"g",
+"K ChatGPT"
+],
+[
+"h",
+"N retenu"
+],
+[
+"i",
+"P retenu"
+],
+[
+"j",
+"K retenu"
+]
+],
+"rows": [
+{
+"p": "janvier",
+"a": "",
+"b": "",
+"c": "",
+"d": "",
+"e": "20",
+"f": "20",
+"g": "20",
+"h": "20",
+"i": "0",
+"j": "12,5",
+"id": "ref-001"
+},
+{
+"p": "février",
+"a": "18",
+"b": "7,5",
+"c": "15",
+"d": "15",
+"e": "20",
+"f": "10",
+"g": "20",
+"h": "20",
+"i": "15",
+"j": "25",
+"id": "ref-002"
+},
+{
+"p": "mars",
+"a": "13,5",
+"b": "6",
+"c": "9",
+"d": "9",
+"e": "25",
+"f": "10",
+"g": "40",
+"h": "25",
+"i": "15",
+"j": "50",
+"id": "ref-003"
+},
+{
+"p": "avril",
+"a": "12",
+"b": "7,5",
+"c": "7,5",
+"d": "6",
+"e": "25",
+"f": "0",
+"g": "40",
+"h": "25",
+"i": "15",
+"j": "50",
+"id": "ref-004"
+},
+{
+"p": "mai",
+"a": "18",
+"b": "12",
+"c": "15",
+"d": "15",
+"e": "20",
+"f": "0",
+"g": "50",
+"h": "20",
+"i": "15",
+"j": "50",
+"id": "ref-005"
+},
+{
+"p": "juin",
+"a": "48",
+"b": "12",
+"c": "45",
+"d": "21",
+"e": "15",
+"f": "0",
+"g": "60",
+"h": "48",
+"i": "10",
+"j": "75",
+"id": "ref-006"
+},
+{
+"p": "juillet",
+"a": "45",
+"b": "12",
+"c": "45",
+"d": "18",
+"e": "10",
+"f": "0",
+"g": "50",
+"h": "45",
+"i": "5",
+"j": "75",
+"id": "ref-007"
+},
+{
+"p": "août",
+"a": "30",
+"b": "12",
+"c": "51",
+"d": "15",
+"e": "10",
+"f": "0",
+"g": "50",
+"h": "30",
+"i": "5",
+"j": "75",
+"id": "ref-008"
+},
+{
+"p": "septembre",
+"a": "18",
+"b": "12",
+"c": "45",
+"d": "12",
+"e": "10",
+"f": "10",
+"g": "40",
+"h": "18",
+"i": "7,5",
+"j": "50",
+"id": "ref-009"
+},
+{
+"p": "octobre",
+"a": "6",
+"b": "12",
+"c": "9",
+"d": "0",
+"e": "0",
+"f": "10",
+"g": "30",
+"h": "6",
+"i": "10",
+"j": "25",
+"id": "ref-010"
+},
+{
+"p": "novembre",
+"a": "9",
+"b": "7,5",
+"c": "7,5",
+"d": "3",
+"e": "0",
+"f": "10",
+"g": "10",
+"h": "9",
+"i": "10",
+"j": "12,5",
+"id": "ref-011"
+},
+{
+"p": "décembre",
+"a": "12",
+"b": "3",
+"c": "7,5",
+"d": "3",
+"e": "0",
+"f": "0",
+"g": "10",
+"h": "12",
+"i": "0",
+"j": "12,5",
+"id": "ref-012"
+}
+]
+},
+"gren": {
+"id": "gren",
+"title": "Grenadiers, programme pour 400 arbres/ha",
+"intro": "Densité 5 × 5 m.",
+"cols": [
+[
+"p",
+"Mois"
+],
+[
+"n",
+"N"
+],
+[
+"p2",
+"P"
+],
+[
+"k",
+"K"
+]
+],
+"rows": [
+{
+"p": "janvier",
+"n": "",
+"p2": "20",
+"k": "",
+"id": "gren-001"
+},
+{
+"p": "février",
+"n": "20",
+"p2": "10",
+"k": "20",
+"id": "gren-002"
+},
+{
+"p": "mars",
+"n": "30",
+"p2": "10",
+"k": "40",
+"id": "gren-003"
+},
+{
+"p": "avril",
+"n": "30",
+"p2": "",
+"k": "40",
+"id": "gren-004"
+},
+{
+"p": "mai",
+"n": "20",
+"p2": "",
+"k": "50",
+"id": "gren-005"
+},
+{
+"p": "juin",
+"n": "15",
+"p2": "",
+"k": "60",
+"id": "gren-006"
+},
+{
+"p": "juillet",
+"n": "10",
+"p2": "",
+"k": "50",
+"id": "gren-007"
+},
+{
+"p": "août",
+"n": "10",
+"p2": "",
+"k": "50",
+"id": "gren-008"
+},
+{
+"p": "septembre",
+"n": "",
+"p2": "10",
+"k": "40",
+"id": "gren-009"
+},
+{
+"p": "octobre",
+"n": "",
+"p2": "10",
+"k": "20",
+"id": "gren-010"
+},
+{
+"p": "novembre",
+"n": "",
+"p2": "10",
+"k": "10",
+"id": "gren-011"
+},
+{
+"p": "décembre",
+"n": "",
+"p2": "",
+"k": "",
+"id": "gren-012"
+}
+]
+},
+"cout": {
+"id": "cout",
+"title": "Quantités recommandées et dépenses",
+"intro": "Non publié sur ce site public. Vos dépenses restent dans votre page privée.",
+"cols": [
+[
+"pr",
+"Produit"
+],
+[
+"q",
+"Quantité"
+],
+[
+"u",
+"Unité"
+],
+[
+"d",
+"Dépense"
+],
+[
+"e",
+"Estimation"
+]
+],
+"rows": []
+},
+"avenir": {
+"id": "avenir",
+"title": "Ce que chaque volet contiendra",
+"intro": "Les deux volets s’accrocheront aux mêmes vergers, groupes et variétés : rien à refaire.",
+"cols": [
+[
+"vo",
+"Volet"
+],
+[
+"ch",
+"Donnée enregistrée"
+],
+[
+"de",
+"À quoi elle sert"
+]
+],
+"rows": [
+{
+"vo": "Journal",
+"ch": "Date, verger, groupe, action, produit, dose, quantité",
+"de": "Cocher ce qui est fait, garder la trace des traitements",
+"id": "avenir-001"
+},
+{
+"vo": "Journal",
+"ch": "Délai avant récolte",
+"de": "Bloquer une vente trop proche d’un traitement",
+"id": "avenir-002"
+},
+{
+"vo": "Production et ventes",
+"ch": "Date, verger, variété, acheteur",
+"de": "Suivre la campagne",
+"id": "avenir-003"
+},
+{
+"vo": "Production et ventes",
+"ch": "Poids vendu, prix au kilo, montant",
+"de": "Chiffre d’affaires par variété et par mois",
+"id": "avenir-004"
+},
+{
+"vo": "Production et ventes",
+"ch": "Dépenses par produit",
+"de": "Marge par verger et par tonne",
+"id": "avenir-005"
+},
+{
+"vo": "Irrigation",
+"ch": "Température, pluie, évapotranspiration du jour",
+"de": "Calculer le besoin",
+"id": "avenir-006"
+},
+{
+"vo": "Irrigation",
+"ch": "Coefficient par mois et par taille d’arbre",
+"de": "Distinguer adultes et jeunes plants",
+"id": "avenir-007"
+},
+{
+"vo": "Irrigation",
+"ch": "Durée et volume apportés",
+"de": "Comparer le besoin et le réel",
+"id": "avenir-008"
+}
+]
+},
+"reunir": {
+"id": "reunir",
+"title": "Informations à réunir pour l’irrigation et les ventes",
+"intro": "Remplissez quand vous voulez.",
+"cols": [
+[
+"v",
+"Verger"
+],
+[
+"k",
+"Information"
+],
+[
+"val",
+"Valeur"
+]
+],
+"rows": [
+{
+"v": "Verger 1",
+"k": "Commune ou coordonnées, pour la météo",
+"val": "",
+"id": "reunir-001"
+},
+{
+"v": "Verger 1",
+"k": "Surface exacte",
+"val": "",
+"id": "reunir-002"
+},
+{
+"v": "Verger 1",
+"k": "Distance entre arbres et entre lignes",
+"val": "",
+"id": "reunir-003"
+},
+{
+"v": "Verger 1",
+"k": "Goutteurs par arbre et débit (L/h)",
+"val": "",
+"id": "reunir-004"
+},
+{
+"v": "Verger 1",
+"k": "Nombre de secteurs d’arrosage",
+"val": "",
+"id": "reunir-005"
+},
+{
+"v": "Verger 1",
+"k": "Source d’eau et salinité",
+"val": "",
+"id": "reunir-006"
+},
+{
+"v": "Verger 1",
+"k": "Type de sol",
+"val": "",
+"id": "reunir-007"
+},
+{
+"v": "Verger 1",
+"k": "Unité de vente : kilo, caisse ou sur pied",
+"val": "",
+"id": "reunir-008"
+},
+{
+"v": "Verger 2",
+"k": "Commune ou coordonnées, pour la météo",
+"val": "",
+"id": "reunir-009"
+},
+{
+"v": "Verger 2",
+"k": "Surface exacte",
+"val": "",
+"id": "reunir-010"
+},
+{
+"v": "Verger 2",
+"k": "Distance entre arbres et entre lignes",
+"val": "",
+"id": "reunir-011"
+},
+{
+"v": "Verger 2",
+"k": "Goutteurs par arbre et débit (L/h)",
+"val": "",
+"id": "reunir-012"
+},
+{
+"v": "Verger 2",
+"k": "Nombre de secteurs d’arrosage",
+"val": "",
+"id": "reunir-013"
+},
+{
+"v": "Verger 2",
+"k": "Source d’eau et salinité",
+"val": "",
+"id": "reunir-014"
+},
+{
+"v": "Verger 2",
+"k": "Type de sol",
+"val": "",
+"id": "reunir-015"
+},
+{
+"v": "Verger 2",
+"k": "Unité de vente : kilo, caisse ou sur pied",
+"val": "",
+"id": "reunir-016"
+}
+],
+"v": 1
+},
+"suite": {
+"id": "suite",
+"title": "Années suivantes",
+"intro": "Vos idées pour la suite, reprises quand nous préparerons 2028.",
+"cols": [
+[
+"v",
+"Verger"
+],
+[
+"a",
+"Année"
+],
+[
+"d",
+"Décision"
+],
+[
+"w",
+"Raison ou précaution"
+],
+[
+"src",
+"Source"
+]
+],
+"v": 1,
+"rows": [
+{
+"id": "suite-001",
+"v": "Verger 2",
+"a": "À partir de 2028",
+"d": "Mélanger DAP au sol et acide phosphorique au goutte à goutte",
+"w": "L’acide nettoie aussi les tuyaux, à condition de descendre à pH 5 pendant l’injection",
+"src": "Votre message du 30/12"
+},
+{
+"id": "suite-002",
+"v": "Verger 2",
+"a": "À partir de 2028",
+"d": "Refaire l’analyse d’eau",
+"w": "Celle de mai 2024 montre 257 mg/L de calcium, 440 de chlorures et 120 de nitrates. Ces valeurs bougent avec les années",
+"src": "Proposition Claude"
+},
+{
+"id": "suite-003",
+"v": "Verger 2",
+"a": "2028",
+"d": "Passer aux doses de deuxième année",
+"w": "Agrumes : 140 à 280 g d’azote par arbre",
+"src": "Vos notes PDF"
+}
+]
+},
+"eau": {
+"id": "eau",
+"title": "Eau du sondage",
+"intro": "Prélèvement du 12 mai 2024, sondage à 100 m situé dans le verger 2. Il arrose les deux vergers.",
+"cols": [
+[
+"k",
+"Mesure"
+],
+[
+"val",
+"Résultat"
+],
+[
+"w",
+"Ce que cela veut dire"
+],
+[
+"ac",
+"Conséquence"
+]
+],
+"rows": [
+{
+"id": "eau-001",
+"k": "Calcium",
+"val": "257 mg/L (12,8 meq/L)",
+"w": "Très élevé : cinq fois le seuil où le phosphore peut faire un dépôt (2,5 meq/L)",
+"ac": "Jamais de DAP ni de MAP dans le goutte à goutte"
+},
+{
+"id": "eau-002",
+"k": "Bicarbonates",
+"val": "347 mg/L (5,7 meq/L)",
+"w": "L’eau résiste à l’acide",
+"ac": "Environ 0,6 kg d’acide phosphorique à 85 % par m³ pour atteindre pH 5. Votre baril : 2,5 kg au moins en 20 minutes, 4 kg en 30 minutes"
+},
+{
+"id": "eau-003",
+"k": "Nitrates",
+"val": "120 mg/L",
+"w": "Chaque m³ apporte 27 g d’azote, soit 82 g d’ammonitre. Verger 1 : l’équivalent de 1,6 à 5,4 kg d’ammonitre par jour d’arrosage",
+"ac": "À déduire des doses quand les volumes d’eau seront connus"
+},
+{
+"id": "eau-004",
+"k": "Sel (chlorures et sodium)",
+"val": "0,575 g/L : 440 mg de chlorures + 135 mg de sodium",
+"w": "Bonne eau pour la région selon votre expérience, et vos arbres produisent bien avec elle. Les chlorures dépassent un peu le repère général de la FAO pour le bigaradier (355 mg/L) : simple point à surveiller",
+"ac": "Garder le sulfate de potasse plutôt que le chlorure. Regarder si le bout des feuilles brûle en fin d’été"
+},
+{
+"id": "eau-005",
+"k": "Conductivité",
+"val": "2,16 mS/cm",
+"w": "Tous sels confondus : 1,79 g/L, surtout du calcaire. Utilisable, votre pratique le montre",
+"ac": "Les pluies d’hiver et un arrosage plus long de temps en temps entraînent les sels, surtout en sol sableux"
+},
+{
+"id": "eau-006",
+"k": "Sodium",
+"val": "135 mg/L",
+"w": "Peu de risque pour la structure du sol",
+"ac": ""
+},
+{
+"id": "eau-007",
+"k": "Dureté",
+"val": "81,7 °f",
+"w": "Eau très dure",
+"ac": "Acide citrique utile dans les bouillies, sauf avec le cuivre"
+},
+{
+"id": "eau-008",
+"k": "pH",
+"val": "6,8",
+"w": "Correct au puits, mais remonte à l’air",
+"ac": "Mesurer aussi au dernier goutteur"
+}
+]
+},
+"memo": {
+"id": "memo",
+"title": "Pense-bête",
+"intro": "Ce qu’il reste à vérifier, demander ou retenir, dans l’ordre des mois.",
+"memo": 1,
+"cols": [
+[
+"v",
+"Verger"
+],
+[
+"p",
+"Quand"
+],
+[
+"t",
+"À retenir"
+],
+[
+"de",
+"Détail"
+]
+],
+"rows": [
+{
+"id": "memo-001",
+"v": "Verger 1",
+"p": "avril",
+"t": "Décision en attente : réduire l’ammonitre de mai à août ?",
+"de": "Où on en est : rien n’est réduit. Le programme reste à 227 kg d’ammonitre de mai à août. C’est vous qui décidez, après vérification.\nL’idée : l’eau du puits contient des nitrates, donc de l’azote. Elle nourrit déjà les arbres.\nLe calcul, à refaire si vous voulez :\n1. Analyse de mai 2024 : 120 mg/L de nitrates.\n2. 120 ÷ 4,43 = 27 g d’azote par m³.\n3. 27 ÷ 0,33 = 82 g d’ammonitre par m³.\n4. Au plus bas, 20 m³ par jour de mai à août (123 jours) : 2 460 m³.\n5. 2 460 × 82 g = environ 200 kg d’ammonitre apportés par l’eau.\nCe qui reste incertain : les arbres n’absorbent pas tout, et l’analyse date de mai 2024.\nLa proposition : diviser par deux, soit 114 kg de moins.\nPour vérifier : montrer l’analyse et ce calcul à un technicien ou au CRDA, et contrôler les nitrates en avril."
+},
+{
+"id": "memo-002",
+"v": "Verger 1",
+"p": "avril",
+"t": "Contrôler les nitrates du puits",
+"de": "Une bandelette ou un petit test au laboratoire suffit, pas besoin d’une analyse complète.\nRésultat proche de 120 mg/L : le calcul de « Décision en attente » tient.\nRésultat bien plus bas : on ne réduit pas l’ammonitre."
+},
+{
+"id": "memo-003",
+"v": "Verger 2",
+"p": "janvier",
+"t": "Dire si le puits arrose aussi le verger 2",
+"de": "Si oui, l’eau ajoute de l’azote aux jeunes clémentiniers, dont le programme est déjà au maximum de 140 g par arbre."
+},
+{
+"id": "memo-004",
+"v": "Verger 1",
+"p": "février",
+"t": "Contrôler l’injection d’acide au premier baril",
+"de": "Chronométrer le baril de 100 L : 20 ou 30 minutes ?\nMinimum d’acide : 2,5 kg s’il se vide en 20 minutes, 4 kg en 30 minutes.\nMesurer le pH au dernier goutteur avec une bandelette : 5 ou un peu moins.\nVerser toujours l’acide dans l’eau, jamais l’inverse. Gants et lunettes."
+},
+{
+"id": "memo-005",
+"v": "Verger 1",
+"p": "mars",
+"t": "Demander à la GIAF la concentration des comprimés",
+"de": "C’est la seule information qui manque pour l’acide gibbérellique des clémentiniers.\nÀ demander : combien de grammes d’acide gibbérellique pur dans un comprimé ?\nPourquoi : vos notes visent 15 à 25 mg/L, soit 1,5 à 2,5 g pour 100 L. Avec 1 g pur par comprimé, cela fait 1,5 à 2,5 comprimés pour 100 L.\nQuand traiter : quand 50 à 80 % des pétales sont tombés."
+},
+{
+"id": "memo-006",
+"v": "Verger 1",
+"p": "mars",
+"t": "Vérifier Sinstar et Black Panther",
+"de": "Demander au revendeur ou au CRDA : sont-ils autorisés sur agrumes, et à quelle dose ?\nJe n’ai trouvé aucune inscription sur agrumes. Prévus en avril puis en juin-juillet."
+},
+{
+"id": "memo-007",
+"v": "Verger 1",
+"p": "septembre",
+"t": "Lire le dos du flacon de Sial ME",
+"de": "Noter la dose et le délai avant récolte, avant de traiter la cératite."
+},
+{
+"id": "memo-008",
+"v": "Verger 1",
+"p": "septembre à octobre",
+"t": "Faire une analyse de feuilles",
+"de": "Elle dira si les arbres ont assez ou trop d’azote. Utile pour préparer 2028."
+},
+{
+"id": "memo-009",
+"v": "",
+"p": "toute l’année",
+"t": "Règles à ne pas oublier",
+"de": "DAP : toujours au sol, jamais dans le goutte à goutte. L’eau est trop calcaire.\nPotasse : du sulfate plutôt que du chlorure, pour ne pas ajouter de sel.\nHuile et soufre : trois semaines d’écart.\nHéliocuivre : sans huile."
+},
+{
+"id": "memo-010",
+"v": "Verger 2",
+"p": "2028",
+"t": "Pour 2028",
+"de": "Mélanger DAP au sol et acide phosphorique au goutte à goutte. Passer aux doses de deuxième année.\nObjectif du verger 1 : 40 T, il faudra recalculer les engrais."
+},
+{
+"id": "memo-011",
+"v": "Verger 2",
+"p": "mars",
+"t": "Vérifier la place des goutteurs des jeunes plants",
+"de": "À faire dès les premiers arrosages, avant l’été.\nPourquoi : dans le sable, l’eau s’étale souvent moins que 40 cm. À 30 cm du tronc, elle peut manquer la petite motte d’un plant de quelques mois.\nComment : après une heure d’arrosage, creuser un peu au pied de quelques plants.\nSi la motte est sèche : rapprocher les goutteurs à 10–15 cm la première année, sans mouiller le tronc.\nSi elle est humide : ne rien changer."
+},
+{
+"id": "memo-012",
+"v": "",
+"p": "août à septembre",
+"t": "Regarder le bout des feuilles (sel)",
+"de": "L’eau contient 0,575 g/L de sel, ce qui convient en pratique dans vos vergers.\nSimple contrôle : si le bout des feuilles brunit en fin d’été, faire un arrosage plus long pour entraîner le sel en profondeur."
+}
+]
+}
+}

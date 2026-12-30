@@ -1,0 +1,500 @@
+{
+"edits": {
+"arbres-001": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-002": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-003": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-004": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-005": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-006": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-007": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-008": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-009": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-010": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-011": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-012": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-013": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-014": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-015": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-016": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-017": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-018": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-019": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-020": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-021": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"arbres-022": {
+"f": {
+"st": "Validé"
+},
+"t": "arbres"
+},
+"conv-001": {
+"f": {
+"st": "Validé"
+},
+"t": "conv"
+},
+"conv-002": {
+"f": {
+"st": "Validé"
+},
+"t": "conv"
+},
+"conv-003": {
+"f": {
+"st": "Validé"
+},
+"t": "conv"
+},
+"conv-004": {
+"f": {
+"st": "Validé"
+},
+"t": "conv"
+},
+"conv-005": {
+"f": {
+"st": "Validé"
+},
+"t": "conv"
+},
+"conv-006": {
+"f": {
+"st": "Validé"
+},
+"t": "conv"
+},
+"eau-003": {
+"f": {
+"st": "Validé"
+},
+"t": "eau"
+},
+"eau-004": {
+"f": {
+"rem": "OK. garde ça en rappel pour l'instant \nje pensais que 0,575g de sel (Na Cl) est tres bon. en tunisie impossible d'avoir mieux"
+},
+"t": "eau"
+},
+"eau-005": {
+"f": {
+"rem": "OK. i"
+},
+"t": "eau"
+},
+"eau-007": {
+"f": {
+"rem": "pas compris"
+},
+"t": "eau"
+},
+"fol-005": {
+"f": {
+"rem": "c'est à 50-80% de la chute des pétales et non à la nouaison"
+},
+"t": "fol"
+},
+"groupes-001": {
+"f": {
+"st": "Validé"
+},
+"t": "groupes"
+},
+"groupes-002": {
+"f": {
+"st": "Validé"
+},
+"t": "groupes"
+},
+"groupes-003": {
+"f": {
+"rem": "jeunes A sont des arberes bien développés 2-2,5m de diamtre à la canopé",
+"st": "Validé"
+},
+"t": "groupes"
+},
+"groupes-004": {
+"f": {
+"st": "Validé"
+},
+"t": "groupes"
+},
+"groupes-005": {
+"f": {
+"st": "Validé"
+},
+"t": "groupes"
+},
+"groupes-006": {
+"f": {
+"st": "Validé"
+},
+"t": "groupes"
+},
+"memo-003": {
+"f": {
+"st": "Fait"
+},
+"t": "memo"
+},
+"q-001": {
+"f": {
+"rep": "oui je confirme 30T. le tableau de suivi n'a pas été mis à jour. un oubli"
+},
+"t": "q"
+},
+"q-002": {
+"f": {
+"rep": "on reste sur 140g par plant. \néventuellement on propose 2 programme: 1 ammontre seul. 2 ammonitre +DAP mais en respectant les dose maximale"
+},
+"t": "q"
+},
+"q-003": {
+"f": {
+"rep": "je n'ai pas compris : réservés aux campagnes nationales depuis juillet 2023,\nnon closer coute trop cher. et le cuivre est un fongicide de contact et non systemique.  il me faut un systémique."
+},
+"t": "q"
+},
+"q-004": {
+"f": {
+"rep": "OUI decaler"
+},
+"t": "q"
+},
+"q-005": {
+"f": {
+"rep": "ce sont 11L et non 22. \npar contre il ya un point de vigilence concernat l' heliocuivre. un produit qui ne tache pas les fruits mais doit être appliqué sans huile (il en contient un peu). et l'huile sera appliqué seule. ce nest pas le cas des autre cuivre ..."
+},
+"t": "q"
+},
+"q-006": {
+"f": {
+"rep": "OUI. c'est une verger que j'ai rajeunit. arranché le mauvais vieux arbres. Gardé que les bon potentiellement. Il en reste 100\nles oliviers constituent les futurs brises vent. il sont aussi jeune que les 330 climentiniers. \nj'ai ommis de les mentionner pour ne pas t'envombrer. \nceci étant. les jeunes olivier seront traité comme les ci-limentiniers. Les agrumes adultes comme seuc du vergr1. ça me semble cohérent comme approche"
+},
+"t": "q"
+},
+"q-007": {
+"f": {
+"rep": "je n'ai pas de piege. mais j'applique de insecticide comme le Sial M plusieurs fois. \nsache qu'il n'ya pas de traitement pour la cératite. Seul l'état peut le faire avec des avions. c'est un ravageur qui se deplace beaucoup. donc aucun traitement local ne donne vraiment de résultat. on traite la cératite de fin septembre à octobre. cette année a été tres chaude et on l'a traité jusqu'à mi novembre"
+},
+"t": "q"
+},
+"q-008": {
+"f": {
+"rep": "a vrais dire il sont irrigué avec le meme circuit goutte a goutte que les adultes. Donc il reçoivent des doses en proporion. (ils ont 1 à 2 goutteurs distants de 70cm) \non pourrait le donner la même dose que les clementiniers si tu préfères"
+},
+"t": "q"
+},
+"q-009": {
+"f": {
+"rep": "il y a 38 sekasli. 18 qui ont 2 ans et 20 qui en ont 1"
+},
+"t": "q"
+},
+"q-010": {
+"f": {
+"rep": "des comprimé sans non vendu par la GIAF. sur les climentiniers. Cassar notamment\nje ne l'ai pas. je demanderai a GIAF mais pas tout de suite."
+},
+"t": "q"
+},
+"q-011": {
+"f": {
+"rep": "je ne donne plus qu'en foliaire. les granules coutent trop cher !!!!"
+},
+"t": "q"
+},
+"q-012": {
+"f": {
+"rep": "restons sur le calcul. \nque recommende l'état de l'art, 1 ou 2 X"
+},
+"t": "q"
+},
+"q-013": {
+"f": {
+"rep": "juin... \nsi non propose"
+},
+"t": "q"
+},
+"q-014": {
+"f": {
+"rep": "pas comris où?"
+},
+"t": "q"
+},
+"q-015": {
+"f": {
+"rep": "ok.",
+"st": "Tranché"
+},
+"t": "q"
+},
+"q-016": {
+"f": {
+"rep": "je ne te comprends pas"
+},
+"t": "q"
+},
+"q-017": {
+"f": {
+"rep": "c'est siale ME \nje t'envoi une photo. \nmais focalise pas trop dessus. Il y a plusieurs sorte d'insecticide utilisable"
+},
+"t": "q"
+},
+"q-018": {
+"f": {
+"rep": "oubli pour l'instant"
+},
+"t": "q"
+},
+"rec-005": {
+"f": {
+"st": "Validé"
+},
+"t": "rec"
+},
+"rec-009": {
+"f": {
+"st": "Validé"
+},
+"t": "rec"
+},
+"rec-010": {
+"f": {
+"rem": "faudrait ajouter novembre ..."
+},
+"t": "rec"
+},
+"rec-011": {
+"f": {
+"rem": "faudrait ajouter novembre ..."
+},
+"t": "rec"
+},
+"rec-021": {
+"del": true,
+"f": {},
+"t": "rec"
+},
+"rec-nmyagq4ca": {
+"f": {
+"g": "clementinier",
+"o": "tunisie",
+"p": "Novembre à décembre, voir janvier",
+"st": "Validé",
+"v2": "cassar"
+},
+"nw": true,
+"t": "rec"
+},
+"rec-nmyagrd5b": {
+"f": {
+"g": "clementinier",
+"p": "janvier-février",
+"st": "Validé",
+"v2": "MA3"
+},
+"nw": true,
+"t": "rec"
+},
+"rec-nmyagrwox": {
+"f": {
+"g": "clementinier",
+"p": "mi octobre novembre",
+"st": "Validé",
+"v2": "CassarX"
+},
+"nw": true,
+"t": "rec"
+},
+"rec-nmyagvw5q": {
+"f": {
+"g": "clementinier",
+"p": "mi septembre - octobre",
+"st": "Validé",
+"v2": "caffin"
+},
+"nw": true,
+"t": "rec"
+},
+"verger-001": {
+"f": {
+"rem": "MBZ1 cad VERGER1. c'est juste quil est sitrué à menzel bou zelfa (MBZ)",
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-002": {
+"f": {
+"rem": "majoritairement. il y a aussi des jeunes plantes ... à un état intermédiaire. on oublie pour l'instant",
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-003": {
+"f": {
+"rem": "OUI",
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-004": {
+"f": {
+"rem": "30T en 2026/27. \nj'epere 40T EN 2027/28",
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-005": {
+"f": {
+"rem": "365 vu qu'il y a aussi des jeunes plantes...\nj'utilise ça pour le calcul. on affinera ça dans le future",
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-006": {
+"f": {
+"rem": "OUI",
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-007": {
+"f": {
+"rem": "OUI",
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-008": {
+"f": {
+"rem": "menzel bouzelfa. en tunisie",
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-015": {
+"f": {
+"rem": "OUI",
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-016": {
+"f": {
+"st": "Validé"
+},
+"t": "verger"
+},
+"verger-017": {
+"f": {
+"st": "Validé"
+},
+"t": "verger"
+}
+},
+"log": {}
+}
